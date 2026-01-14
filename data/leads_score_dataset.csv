@@ -1,0 +1,601 @@
+lead_id,date_creation,source,secteur,taille_entreprise,fonction_contact,pays,ville,budget_estime,interactions,derniere_interaction,produit_interesse,statut,achat
+LD-100000,2025-04-23,Google Ads,Services,11-50,Responsable Achats,Cameroun,Garoua,216000,8,2025-10-09,Pack Pro,Gagné,1
+LD-100001,2025-09-14,Google Ads,Santé,1-10,DAF,Cameroun,Douala,157000,7,2025-10-20,Pack Pro,Perdu,0
+LD-100002,2025-04-20,Emailing,Services,51-200,Chef de Projet,Cameroun,Yaoundé,258000,10,2025-11-14,Pack Pro,Gagné,1
+LD-100003,2025-02-20,Google Ads,Santé,11-50,Chef de Projet,Cameroun,Bafoussam,424000,4,2025-07-03,Pack Entreprise,RDV pris,0
+LD-100004,2025-03-22,Site Web,Industrie,1-10,Chef de Projet,Cameroun,Yaoundé,411000,10,2025-08-28,Pack Starter,RDV pris,1
+LD-100005,2025-04-11,Google Ads,Tech,11-50,DAF,Cameroun,Douala,50000,1,2025-05-19,Pack Pro,Contacté,0
+LD-100006,2025-05-28,Facebook Ads,Éducation,201-500,Manager Opérations,Cameroun,Bafoussam,209000,5,2025-06-24,Pack Starter,Contacté,1
+LD-100007,2025-10-07,Google Ads,Retail,51-200,Autre,Cameroun,Yaoundé,567000,3,2025-12-02,Pack Pro,Contacté,1
+LD-100008,2025-03-30,Facebook Ads,Finance,11-50,DAF,Cameroun,Yaoundé,364000,11,2025-05-23,Pack Entreprise,Gagné,1
+LD-100009,2025-09-03,LinkedIn,Services,1-10,DRH,Cameroun,Garoua,95000,4,2026-01-13,Pack Entreprise,Gagné,1
+LD-100010,2025-07-04,Facebook Ads,Services,1-10,DG,Cameroun,Yaoundé,774000,6,2025-12-17,Pack Pro,Contacté,1
+LD-100011,2025-09-21,Referral,Finance,201-500,Manager Opérations,Cameroun,Douala,345000,8,2025-12-10,Pack Pro,RDV pris,1
+LD-100012,2025-09-22,Emailing,Services,51-200,DRH,Cameroun,Garoua,419000,11,2025-12-14,Pack Entreprise,Contacté,1
+LD-100013,2025-11-17,Google Ads,Santé,11-50,Chef de Projet,Cameroun,Douala,422000,5,2025-12-21,Pack Entreprise,Contacté,1
+LD-100014,2025-01-29,Facebook Ads,Retail,201-500,Autre,Cameroun,Bafoussam,284000,8,2025-02-19,Pack Pro,Contacté,1
+LD-100015,2025-11-21,Google Ads,Services,1-10,DRH,Cameroun,Douala,219000,7,2025-12-12,Pack Starter,Contacté,0
+LD-100016,2025-12-13,Salon,Finance,51-200,Chef de Projet,Cameroun,Douala,732000,5,2025-12-28,Pack Starter,RDV pris,0
+LD-100017,2025-02-07,LinkedIn,Finance,1-10,DRH,Cameroun,Douala,531000,5,2025-12-16,Pack Entreprise,Perdu,0
+LD-100018,2025-06-25,Facebook Ads,Éducation,1-10,DG,Cameroun,Douala,498000,9,2025-08-08,Pack Pro,Contacté,0
+LD-100019,2025-08-07,LinkedIn,Industrie,11-50,Chef de Projet,Cameroun,Kribi,454000,3,2025-10-25,Pack Pro,Perdu,0
+LD-100020,2025-04-20,Google Ads,Finance,11-50,Manager Opérations,Cameroun,Douala,169000,7,2025-07-21,Pack Pro,Proposition,0
+LD-100021,2025-08-27,Google Ads,Éducation,500+,Autre,Cameroun,Yaoundé,580000,9,2025-09-14,Pack Starter,RDV pris,0
+LD-100022,2025-11-28,Facebook Ads,Industrie,11-50,Manager Opérations,Cameroun,Douala,198000,8,2025-12-02,Pack Starter,Contacté,0
+LD-100023,2025-04-23,Site Web,Éducation,201-500,DAF,Cameroun,Buea,401000,4,2025-07-29,Pack Pro,Gagné,1
+LD-100024,2025-11-10,Facebook Ads,Éducation,51-200,Manager Opérations,Cameroun,Douala,55000,4,2025-11-15,Pack Starter,Perdu,0
+LD-100025,2025-06-26,Facebook Ads,Finance,51-200,DRH,Cameroun,Douala,50000,7,2025-07-09,Pack Pro,RDV pris,0
+LD-100026,2025-02-02,Facebook Ads,Tech,500+,Autre,Cameroun,Douala,407000,4,2025-06-03,Pack Pro,Contacté,0
+LD-100027,2025-02-07,LinkedIn,Tech,11-50,Chef de Projet,Cameroun,Yaoundé,204000,4,2025-04-16,Pack Pro,Perdu,0
+LD-100028,2025-09-04,Google Ads,Industrie,11-50,Responsable Achats,Cameroun,Kribi,50000,6,2025-11-16,Pack Starter,Contacté,1
+LD-100029,2025-04-04,Google Ads,Tech,1-10,Manager Opérations,Cameroun,Kribi,447000,3,2025-04-09,Pack Pro,Perdu,0
+LD-100030,2025-06-04,Google Ads,Services,1-10,Chef de Projet,Cameroun,Douala,732000,8,2025-08-10,Pack Starter,Contacté,0
+LD-100031,2025-07-23,Referral,Services,201-500,Chef de Projet,Cameroun,Douala,600000,7,2025-10-10,Pack Starter,Gagné,1
+LD-100032,2025-11-24,Google Ads,Services,11-50,DG,Cameroun,Douala,304000,6,2026-01-12,Pack Starter,Contacté,0
+LD-100033,2025-08-30,Site Web,Retail,11-50,DG,Cameroun,Douala,352000,11,2025-11-24,Pack Starter,Nouveau,0
+LD-100034,2025-05-21,Google Ads,Tech,1-10,DAF,Cameroun,Yaoundé,510000,4,2025-12-16,Pack Entreprise,Proposition,0
+LD-100035,2025-01-19,Facebook Ads,Santé,11-50,Responsable Achats,Cameroun,Douala,552000,6,2025-05-22,Pack Entreprise,Nouveau,0
+LD-100036,2026-01-12,Site Web,Santé,51-200,Manager Opérations,Cameroun,Yaoundé,288000,7,2026-01-12,Pack Starter,Gagné,1
+LD-100037,2025-04-27,Salon,Services,1-10,DAF,Cameroun,Garoua,356000,8,2025-08-15,Pack Pro,RDV pris,0
+LD-100038,2025-03-11,Google Ads,Finance,51-200,Responsable Achats,Cameroun,Douala,404000,8,2025-12-10,Pack Pro,Contacté,1
+LD-100039,2025-02-01,Emailing,Retail,51-200,Manager Opérations,Cameroun,Douala,450000,8,2025-12-30,Pack Pro,Contacté,1
+LD-100040,2025-08-12,LinkedIn,Finance,51-200,DAF,Cameroun,Douala,326000,7,2026-01-08,Pack Entreprise,Gagné,1
+LD-100041,2025-12-01,Google Ads,Industrie,1-10,Autre,Cameroun,Douala,328000,1,2026-01-03,Pack Pro,RDV pris,0
+LD-100042,2025-10-07,Emailing,Industrie,51-200,Manager Opérations,Cameroun,Douala,598000,9,2025-11-25,Pack Starter,Gagné,1
+LD-100043,2025-03-10,Salon,Tech,1-10,Responsable Achats,Cameroun,Yaoundé,568000,7,2025-08-24,Pack Starter,Gagné,1
+LD-100044,2025-02-28,Google Ads,Finance,11-50,Manager Opérations,Cameroun,Douala,436000,4,2026-01-07,Pack Pro,Perdu,0
+LD-100045,2025-05-27,LinkedIn,Retail,51-200,Responsable Achats,Cameroun,Yaoundé,659000,4,2025-08-01,Pack Entreprise,RDV pris,0
+LD-100046,2025-11-30,Google Ads,Services,51-200,Autre,Cameroun,Garoua,280000,3,2025-12-15,Pack Pro,Proposition,1
+LD-100047,2025-11-30,Facebook Ads,Éducation,1-10,Manager Opérations,Cameroun,Buea,642000,5,2026-01-09,Pack Starter,Contacté,0
+LD-100048,2025-07-23,Site Web,Finance,201-500,Manager Opérations,Cameroun,Yaoundé,448000,8,2025-09-28,Pack Starter,Gagné,1
+LD-100049,2025-06-13,LinkedIn,Retail,1-10,Autre,Cameroun,Douala,939000,1,2025-08-02,Pack Entreprise,Gagné,1
+LD-100050,2026-01-02,LinkedIn,Santé,51-200,Autre,Cameroun,Douala,135000,10,2026-01-08,Pack Starter,Gagné,1
+LD-100051,2025-05-09,LinkedIn,Services,500+,Autre,Cameroun,Douala,226000,5,2025-07-29,Pack Pro,Contacté,0
+LD-100052,2025-06-29,LinkedIn,Finance,11-50,DRH,Cameroun,Buea,425000,7,2025-12-23,Pack Pro,Perdu,0
+LD-100053,2026-01-09,Google Ads,Tech,201-500,DAF,Cameroun,Buea,422000,4,2026-01-13,Pack Starter,Gagné,1
+LD-100054,2025-12-10,Site Web,Finance,51-200,Chef de Projet,Cameroun,Douala,701000,3,2025-12-20,Pack Starter,Nouveau,0
+LD-100055,2025-08-01,Referral,Services,51-200,Manager Opérations,Cameroun,Douala,230000,3,2025-10-27,Pack Starter,Gagné,1
+LD-100056,2025-04-25,Referral,Industrie,51-200,Chef de Projet,Cameroun,Douala,513000,8,2026-01-09,Pack Starter,Contacté,1
+LD-100057,2025-03-19,Google Ads,Services,51-200,Chef de Projet,Cameroun,Douala,559000,5,2025-10-28,Pack Pro,Nouveau,0
+LD-100058,2025-08-10,Google Ads,Finance,1-10,DRH,Cameroun,Kribi,477000,8,2025-09-12,Pack Pro,Contacté,1
+LD-100059,2025-09-28,Facebook Ads,Retail,51-200,DRH,Cameroun,Douala,177000,7,2025-11-30,Pack Starter,Gagné,1
+LD-100060,2025-01-26,Google Ads,Services,1-10,Manager Opérations,Cameroun,Douala,603000,12,2025-09-01,Pack Pro,Proposition,1
+LD-100061,2025-07-31,Facebook Ads,Santé,500+,DRH,Cameroun,Douala,571000,7,2025-11-17,Pack Starter,Gagné,1
+LD-100062,2025-09-21,Referral,Industrie,1-10,Chef de Projet,Cameroun,Douala,458000,9,2025-09-23,Pack Starter,Proposition,1
+LD-100063,2025-08-05,Emailing,Retail,1-10,Chef de Projet,Cameroun,Douala,387000,5,2025-09-22,Pack Pro,Contacté,1
+LD-100064,2026-01-09,Google Ads,Tech,201-500,Manager Opérations,Cameroun,Bafoussam,391000,5,2026-01-13,Pack Pro,Perdu,0
+LD-100065,2025-09-26,Google Ads,Services,1-10,Chef de Projet,Cameroun,Douala,336000,4,2025-10-22,Pack Pro,Contacté,0
+LD-100066,2025-07-10,Referral,Industrie,11-50,Manager Opérations,Cameroun,Yaoundé,465000,8,2025-09-04,Pack Starter,Proposition,1
+LD-100067,2025-02-13,Facebook Ads,Retail,51-200,Chef de Projet,Cameroun,Douala,356000,5,2025-06-01,Pack Pro,RDV pris,1
+LD-100068,2025-04-20,Site Web,Finance,1-10,DRH,Cameroun,Douala,197000,4,2025-06-06,Pack Starter,Contacté,1
+LD-100069,2025-04-04,Google Ads,Industrie,1-10,Chef de Projet,Cameroun,Douala,161000,4,2025-05-18,Pack Entreprise,Nouveau,0
+LD-100070,2025-06-29,Facebook Ads,Tech,11-50,Chef de Projet,Cameroun,Douala,215000,6,2025-09-06,Pack Pro,Perdu,0
+LD-100071,2025-12-04,Facebook Ads,Services,1-10,DRH,Cameroun,Douala,390000,2,2026-01-08,Pack Entreprise,Perdu,0
+LD-100072,2025-08-24,Site Web,Tech,1-10,Manager Opérations,Cameroun,Douala,345000,7,2025-08-24,Pack Starter,Proposition,1
+LD-100073,2025-01-16,Google Ads,Finance,1-10,Autre,Cameroun,Bafoussam,389000,7,2025-04-28,Pack Pro,Perdu,0
+LD-100074,2025-12-28,Referral,Services,11-50,DRH,Cameroun,Yaoundé,440000,5,2025-12-29,Pack Pro,Gagné,1
+LD-100075,2025-02-27,Facebook Ads,Services,11-50,Chef de Projet,Cameroun,Buea,237000,9,2025-08-26,Pack Starter,Gagné,1
+LD-100076,2025-05-09,Facebook Ads,Services,1-10,Autre,Cameroun,Douala,614000,5,2025-07-10,Pack Pro,Proposition,0
+LD-100077,2025-10-02,Emailing,Retail,51-200,Autre,Cameroun,Yaoundé,302000,3,2025-12-23,Pack Pro,Contacté,0
+LD-100078,2025-04-05,Facebook Ads,Retail,51-200,Responsable Achats,Cameroun,Yaoundé,272000,9,2025-09-18,Pack Entreprise,RDV pris,1
+LD-100079,2025-03-15,Facebook Ads,Santé,1-10,Chef de Projet,Cameroun,Douala,437000,3,2025-11-09,Pack Starter,Nouveau,0
+LD-100080,2025-12-29,LinkedIn,Retail,11-50,Autre,Cameroun,Douala,50000,3,2026-01-08,Pack Entreprise,Gagné,1
+LD-100081,2025-12-06,Emailing,Éducation,201-500,Manager Opérations,Cameroun,Douala,208000,7,2025-12-23,Pack Starter,Proposition,0
+LD-100082,2025-05-16,Google Ads,Retail,51-200,DAF,Cameroun,Yaoundé,527000,8,2025-12-11,Pack Pro,Contacté,1
+LD-100083,2025-01-15,Facebook Ads,Industrie,11-50,DG,Cameroun,Douala,50000,4,2025-07-07,Pack Pro,Contacté,0
+LD-100084,2026-01-05,Site Web,Industrie,11-50,Chef de Projet,Cameroun,Douala,551000,6,2026-01-13,Pack Starter,Contacté,0
+LD-100085,2025-05-16,Referral,Retail,1-10,Manager Opérations,Cameroun,Kribi,622000,5,2026-01-12,Pack Entreprise,Proposition,1
+LD-100086,2025-11-25,Emailing,Éducation,201-500,DRH,Cameroun,Douala,283000,4,2025-12-24,Pack Entreprise,Gagné,1
+LD-100087,2025-05-22,Salon,Industrie,201-500,Responsable Achats,Cameroun,Buea,403000,8,2025-10-28,Pack Entreprise,Contacté,1
+LD-100088,2025-06-01,Referral,Industrie,201-500,Chef de Projet,Cameroun,Bafoussam,551000,6,2025-07-29,Pack Entreprise,Contacté,0
+LD-100089,2025-12-12,Google Ads,Tech,1-10,Manager Opérations,Cameroun,Bafoussam,266000,4,2026-01-07,Pack Pro,RDV pris,0
+LD-100090,2025-05-11,Google Ads,Santé,11-50,Autre,Cameroun,Yaoundé,506000,13,2025-10-24,Pack Pro,Contacté,1
+LD-100091,2025-02-21,Referral,Industrie,1-10,Chef de Projet,Cameroun,Douala,229000,9,2025-12-13,Pack Entreprise,RDV pris,1
+LD-100092,2025-03-05,Referral,Tech,11-50,Autre,Cameroun,Yaoundé,264000,6,2025-05-28,Pack Starter,Nouveau,0
+LD-100093,2026-01-03,Site Web,Industrie,11-50,Autre,Cameroun,Yaoundé,206000,4,2026-01-11,Pack Pro,Gagné,1
+LD-100094,2025-10-16,LinkedIn,Industrie,51-200,DRH,Cameroun,Yaoundé,412000,4,2025-11-27,Pack Pro,Contacté,1
+LD-100095,2025-10-18,Google Ads,Finance,1-10,Chef de Projet,Cameroun,Douala,558000,8,2025-11-03,Pack Pro,Gagné,1
+LD-100096,2025-08-02,LinkedIn,Santé,201-500,DG,Cameroun,Douala,317000,6,2025-08-30,Pack Starter,Contacté,0
+LD-100097,2025-11-22,LinkedIn,Industrie,1-10,Autre,Cameroun,Douala,121000,6,2025-12-21,Pack Starter,Contacté,1
+LD-100098,2025-03-09,Google Ads,Éducation,1-10,DRH,Cameroun,Douala,155000,10,2025-06-16,Pack Starter,Proposition,0
+LD-100099,2025-04-06,Salon,Industrie,201-500,Chef de Projet,Cameroun,Yaoundé,421000,6,2025-05-04,Pack Starter,Perdu,0
+LD-100100,2025-03-25,LinkedIn,Éducation,51-200,Autre,Cameroun,Bafoussam,682000,6,2025-07-29,Pack Starter,Contacté,0
+LD-100101,2025-11-02,Facebook Ads,Services,11-50,DAF,Cameroun,Yaoundé,421000,5,2025-12-19,Pack Starter,Gagné,1
+LD-100102,2026-01-08,LinkedIn,Finance,51-200,Autre,Cameroun,Yaoundé,280000,5,2026-01-09,Pack Starter,Proposition,1
+LD-100103,2025-02-16,Referral,Santé,1-10,DG,Cameroun,Douala,488000,10,2025-12-30,Pack Pro,Contacté,1
+LD-100104,2025-09-30,Site Web,Industrie,1-10,Manager Opérations,Cameroun,Douala,307000,7,2025-12-21,Pack Starter,Proposition,1
+LD-100105,2025-05-20,Google Ads,Santé,11-50,Manager Opérations,Cameroun,Douala,282000,8,2025-09-19,Pack Pro,Contacté,1
+LD-100106,2025-02-16,LinkedIn,Santé,11-50,Responsable Achats,Cameroun,Douala,177000,9,2025-12-23,Pack Starter,Gagné,1
+LD-100107,2025-12-31,Google Ads,Santé,51-200,Manager Opérations,Cameroun,Douala,604000,12,2026-01-06,Pack Pro,Contacté,1
+LD-100108,2026-01-12,LinkedIn,Retail,1-10,Autre,Cameroun,Douala,50000,5,2026-01-12,Pack Starter,Proposition,1
+LD-100109,2026-01-12,Facebook Ads,Éducation,51-200,Responsable Achats,Cameroun,Douala,494000,7,2026-01-12,Pack Pro,Contacté,0
+LD-100110,2025-11-18,Emailing,Éducation,51-200,Manager Opérations,Cameroun,Yaoundé,267000,7,2026-01-10,Pack Pro,Contacté,0
+LD-100111,2025-12-26,Site Web,Retail,1-10,Autre,Cameroun,Douala,276000,8,2026-01-13,Pack Pro,Contacté,1
+LD-100112,2025-03-21,LinkedIn,Éducation,1-10,Chef de Projet,Cameroun,Douala,655000,6,2025-10-28,Pack Starter,Proposition,0
+LD-100113,2025-06-07,LinkedIn,Tech,11-50,DG,Cameroun,Douala,221000,5,2025-06-29,Pack Pro,Gagné,1
+LD-100114,2025-01-22,Facebook Ads,Éducation,51-200,Autre,Cameroun,Yaoundé,228000,10,2025-05-06,Pack Starter,Proposition,1
+LD-100115,2025-03-28,LinkedIn,Éducation,51-200,DG,Cameroun,Yaoundé,327000,8,2025-04-08,Pack Pro,Proposition,0
+LD-100116,2025-01-28,Google Ads,Éducation,51-200,Manager Opérations,Cameroun,Douala,424000,5,2025-02-14,Pack Starter,Contacté,1
+LD-100117,2025-10-19,Referral,Éducation,11-50,Manager Opérations,Cameroun,Douala,270000,6,2025-11-09,Pack Pro,Gagné,1
+LD-100118,2025-10-01,Facebook Ads,Retail,1-10,Chef de Projet,Cameroun,Buea,67000,12,2025-11-30,Pack Starter,Gagné,1
+LD-100119,2025-03-10,Referral,Éducation,11-50,DAF,Cameroun,Yaoundé,194000,2,2025-03-30,Pack Pro,Contacté,0
+LD-100120,2025-10-16,Google Ads,Industrie,1-10,DAF,Cameroun,Yaoundé,581000,10,2026-01-12,Pack Starter,Gagné,1
+LD-100121,2025-12-24,Referral,Retail,51-200,Chef de Projet,Cameroun,Douala,363000,10,2026-01-02,Pack Starter,Contacté,1
+LD-100122,2025-05-15,Referral,Tech,1-10,DAF,Cameroun,Bafoussam,431000,6,2025-07-18,Pack Starter,Contacté,1
+LD-100123,2025-03-28,Google Ads,Industrie,1-10,Manager Opérations,Cameroun,Garoua,303000,5,2025-08-25,Pack Starter,RDV pris,1
+LD-100124,2025-01-26,Google Ads,Éducation,11-50,Chef de Projet,Cameroun,Douala,231000,9,2025-10-31,Pack Pro,Gagné,1
+LD-100125,2025-02-10,Emailing,Retail,11-50,Chef de Projet,Cameroun,Yaoundé,652000,5,2025-05-26,Pack Pro,Gagné,1
+LD-100126,2025-12-01,LinkedIn,Industrie,51-200,DRH,Cameroun,Douala,316000,3,2025-12-03,Pack Pro,Contacté,0
+LD-100127,2025-04-07,Facebook Ads,Services,11-50,Responsable Achats,Cameroun,Yaoundé,270000,7,2025-04-21,Pack Starter,Contacté,0
+LD-100128,2025-03-12,Google Ads,Finance,201-500,Autre,Cameroun,Douala,547000,5,2025-11-29,Pack Starter,Gagné,1
+LD-100129,2025-05-04,Google Ads,Finance,201-500,Manager Opérations,Cameroun,Douala,220000,4,2025-06-01,Pack Entreprise,RDV pris,0
+LD-100130,2025-03-21,Referral,Finance,201-500,DG,Cameroun,Buea,243000,7,2025-09-27,Pack Starter,Gagné,1
+LD-100131,2025-03-14,LinkedIn,Services,51-200,DRH,Cameroun,Bafoussam,352000,8,2025-07-09,Pack Starter,Gagné,1
+LD-100132,2025-08-04,Facebook Ads,Industrie,51-200,Responsable Achats,Cameroun,Douala,350000,10,2025-12-08,Pack Entreprise,Gagné,1
+LD-100133,2025-12-30,LinkedIn,Services,51-200,Autre,Cameroun,Kribi,397000,6,2025-12-30,Pack Starter,Contacté,1
+LD-100134,2025-07-31,Salon,Retail,11-50,Responsable Achats,Cameroun,Douala,727000,2,2025-12-27,Pack Starter,Proposition,0
+LD-100135,2025-11-01,Salon,Tech,11-50,DG,Cameroun,Douala,411000,10,2025-12-22,Pack Starter,RDV pris,0
+LD-100136,2025-12-03,Facebook Ads,Industrie,51-200,Manager Opérations,Cameroun,Bafoussam,50000,8,2025-12-21,Pack Pro,Gagné,1
+LD-100137,2025-11-29,Google Ads,Santé,1-10,DG,Cameroun,Douala,409000,5,2025-12-08,Pack Starter,Contacté,1
+LD-100138,2025-05-05,Google Ads,Services,1-10,DRH,Cameroun,Douala,357000,6,2026-01-08,Pack Pro,Gagné,1
+LD-100139,2025-07-14,Facebook Ads,Finance,201-500,Autre,Cameroun,Yaoundé,358000,8,2025-09-07,Pack Starter,RDV pris,1
+LD-100140,2025-07-01,Google Ads,Tech,1-10,Chef de Projet,Cameroun,Douala,394000,8,2025-10-05,Pack Starter,Gagné,1
+LD-100141,2025-04-17,Facebook Ads,Retail,11-50,DG,Cameroun,Douala,345000,9,2025-08-02,Pack Starter,RDV pris,0
+LD-100142,2025-06-28,Facebook Ads,Industrie,51-200,Manager Opérations,Cameroun,Douala,341000,6,2025-08-13,Pack Pro,Contacté,0
+LD-100143,2025-05-29,Referral,Finance,1-10,DAF,Cameroun,Yaoundé,460000,11,2025-09-01,Pack Starter,Proposition,0
+LD-100144,2025-12-13,Google Ads,Industrie,201-500,DAF,Cameroun,Douala,252000,12,2025-12-17,Pack Pro,Gagné,1
+LD-100145,2025-03-10,Referral,Tech,1-10,Manager Opérations,Cameroun,Douala,179000,6,2025-03-10,Pack Starter,Gagné,1
+LD-100146,2025-08-03,Facebook Ads,Éducation,201-500,Manager Opérations,Cameroun,Yaoundé,894000,10,2025-09-19,Pack Starter,Contacté,1
+LD-100147,2025-11-18,LinkedIn,Santé,51-200,Chef de Projet,Cameroun,Douala,221000,5,2025-11-24,Pack Starter,Proposition,0
+LD-100148,2025-03-23,Google Ads,Santé,1-10,Autre,Cameroun,Douala,368000,7,2025-07-24,Pack Pro,Gagné,1
+LD-100149,2025-04-21,Salon,Santé,1-10,DRH,Cameroun,Yaoundé,81000,3,2025-12-08,Pack Pro,RDV pris,1
+LD-100150,2025-12-25,Salon,Éducation,11-50,Autre,Cameroun,Yaoundé,371000,5,2025-12-28,Pack Pro,Proposition,1
+LD-100151,2025-11-04,Google Ads,Finance,11-50,Manager Opérations,Cameroun,Douala,182000,6,2025-11-04,Pack Entreprise,Contacté,0
+LD-100152,2026-01-08,Referral,Tech,1-10,DRH,Cameroun,Bafoussam,270000,5,2026-01-08,Pack Pro,Perdu,0
+LD-100153,2025-10-07,Google Ads,Retail,500+,Autre,Cameroun,Yaoundé,538000,10,2025-11-26,Pack Pro,RDV pris,1
+LD-100154,2025-12-08,LinkedIn,Services,1-10,DG,Cameroun,Douala,435000,6,2025-12-18,Pack Pro,RDV pris,1
+LD-100155,2025-04-30,Facebook Ads,Santé,201-500,Manager Opérations,Cameroun,Yaoundé,452000,7,2025-09-03,Pack Pro,Nouveau,0
+LD-100156,2025-07-07,Google Ads,Santé,1-10,Chef de Projet,Cameroun,Yaoundé,50000,3,2025-07-12,Pack Starter,Nouveau,0
+LD-100157,2025-01-22,Facebook Ads,Tech,500+,DRH,Cameroun,Yaoundé,681000,7,2025-05-20,Pack Pro,Gagné,1
+LD-100158,2025-04-16,Emailing,Retail,1-10,Autre,Cameroun,Yaoundé,135000,7,2025-08-05,Pack Entreprise,Gagné,1
+LD-100159,2025-06-05,Google Ads,Retail,11-50,DRH,Cameroun,Yaoundé,625000,9,2025-09-09,Pack Starter,Gagné,1
+LD-100160,2025-07-12,LinkedIn,Finance,11-50,Autre,Cameroun,Kribi,534000,4,2025-10-22,Pack Entreprise,Gagné,1
+LD-100161,2025-12-25,Google Ads,Retail,1-10,DG,Cameroun,Yaoundé,454000,7,2026-01-09,Pack Pro,Nouveau,0
+LD-100162,2025-12-19,Google Ads,Éducation,201-500,DAF,Cameroun,Bafoussam,196000,7,2025-12-31,Pack Starter,RDV pris,1
+LD-100163,2025-06-03,Facebook Ads,Retail,1-10,Responsable Achats,Cameroun,Yaoundé,377000,8,2025-12-09,Pack Entreprise,Gagné,1
+LD-100164,2026-01-12,Site Web,Éducation,11-50,Autre,Cameroun,Bafoussam,265000,7,2026-01-13,Pack Starter,Proposition,1
+LD-100165,2025-12-29,Salon,Retail,11-50,DAF,Cameroun,Buea,355000,6,2026-01-02,Pack Starter,Gagné,1
+LD-100166,2025-10-26,Facebook Ads,Industrie,51-200,Autre,Cameroun,Douala,305000,7,2025-11-13,Pack Starter,Gagné,1
+LD-100167,2025-02-26,Salon,Tech,1-10,DRH,Cameroun,Douala,50000,12,2025-06-09,Pack Pro,Nouveau,0
+LD-100168,2025-07-30,Google Ads,Finance,1-10,Manager Opérations,Cameroun,Yaoundé,552000,8,2025-11-07,Pack Starter,Gagné,1
+LD-100169,2025-04-30,Facebook Ads,Santé,1-10,Responsable Achats,Cameroun,Douala,335000,3,2025-07-01,Pack Entreprise,Perdu,0
+LD-100170,2025-08-17,LinkedIn,Santé,11-50,DAF,Cameroun,Yaoundé,263000,4,2026-01-01,Pack Starter,RDV pris,0
+LD-100171,2025-11-11,Facebook Ads,Retail,1-10,Autre,Cameroun,Yaoundé,249000,8,2025-12-11,Pack Starter,Contacté,0
+LD-100172,2025-08-31,Facebook Ads,Tech,500+,Manager Opérations,Cameroun,Buea,415000,5,2025-12-26,Pack Pro,RDV pris,1
+LD-100173,2025-12-11,Referral,Retail,11-50,Chef de Projet,Cameroun,Douala,189000,9,2026-01-03,Pack Starter,Gagné,1
+LD-100174,2025-04-08,Google Ads,Tech,51-200,Manager Opérations,Cameroun,Yaoundé,50000,10,2025-07-10,Pack Pro,Gagné,1
+LD-100175,2025-11-08,Emailing,Finance,11-50,Manager Opérations,Cameroun,Douala,423000,12,2025-11-23,Pack Starter,Proposition,1
+LD-100176,2025-08-29,Referral,Services,1-10,Chef de Projet,Cameroun,Douala,443000,7,2025-12-09,Pack Entreprise,Contacté,0
+LD-100177,2025-01-22,Emailing,Services,11-50,Autre,Cameroun,Douala,314000,8,2025-05-20,Pack Pro,Nouveau,0
+LD-100178,2025-06-12,LinkedIn,Tech,1-10,Chef de Projet,Cameroun,Douala,143000,7,2025-08-04,Pack Starter,Contacté,0
+LD-100179,2025-07-31,Emailing,Finance,11-50,Manager Opérations,Cameroun,Douala,366000,6,2026-01-02,Pack Starter,RDV pris,1
+LD-100180,2025-06-30,Google Ads,Retail,11-50,Chef de Projet,Cameroun,Yaoundé,86000,7,2025-10-03,Pack Starter,Contacté,0
+LD-100181,2025-04-03,LinkedIn,Éducation,11-50,Chef de Projet,Cameroun,Yaoundé,165000,1,2025-04-16,Pack Entreprise,Contacté,1
+LD-100182,2025-10-13,LinkedIn,Santé,500+,Manager Opérations,Cameroun,Douala,215000,3,2025-11-28,Pack Pro,RDV pris,1
+LD-100183,2025-05-27,Site Web,Santé,1-10,Chef de Projet,Cameroun,Douala,502000,7,2025-09-10,Pack Starter,RDV pris,1
+LD-100184,2025-03-02,Facebook Ads,Santé,11-50,Manager Opérations,Cameroun,Douala,285000,4,2025-12-01,Pack Starter,Proposition,1
+LD-100185,2025-06-19,LinkedIn,Industrie,1-10,Chef de Projet,Cameroun,Kribi,269000,3,2025-11-14,Pack Entreprise,Perdu,0
+LD-100186,2025-08-04,Salon,Services,11-50,Autre,Cameroun,Buea,702000,6,2025-09-04,Pack Starter,Contacté,0
+LD-100187,2025-11-22,Google Ads,Éducation,51-200,Autre,Cameroun,Douala,413000,7,2025-11-29,Pack Pro,Contacté,1
+LD-100188,2025-10-15,Emailing,Services,1-10,Autre,Cameroun,Douala,411000,5,2025-12-08,Pack Pro,RDV pris,0
+LD-100189,2025-02-03,Google Ads,Éducation,51-200,Chef de Projet,Cameroun,Douala,283000,7,2025-02-19,Pack Starter,RDV pris,0
+LD-100190,2025-06-30,Facebook Ads,Services,11-50,Chef de Projet,Cameroun,Yaoundé,243000,7,2025-09-01,Pack Pro,Nouveau,0
+LD-100191,2025-09-26,LinkedIn,Industrie,1-10,DAF,Cameroun,Douala,50000,7,2025-10-11,Pack Starter,Contacté,0
+LD-100192,2025-08-14,Google Ads,Santé,500+,Manager Opérations,Cameroun,Douala,524000,8,2025-08-17,Pack Starter,Gagné,1
+LD-100193,2025-06-17,Facebook Ads,Santé,11-50,DRH,Cameroun,Douala,431000,7,2025-12-27,Pack Entreprise,Contacté,0
+LD-100194,2025-07-02,Facebook Ads,Éducation,51-200,DG,Cameroun,Douala,318000,12,2025-07-19,Pack Pro,Gagné,1
+LD-100195,2025-05-04,Facebook Ads,Santé,11-50,Autre,Cameroun,Douala,325000,5,2025-05-06,Pack Pro,RDV pris,0
+LD-100196,2025-10-12,Salon,Services,500+,Autre,Cameroun,Douala,483000,8,2026-01-07,Pack Pro,Contacté,1
+LD-100197,2025-05-22,Emailing,Éducation,1-10,Manager Opérations,Cameroun,Yaoundé,70000,6,2025-07-05,Pack Starter,RDV pris,0
+LD-100198,2025-08-05,LinkedIn,Industrie,11-50,DRH,Cameroun,Douala,244000,6,2025-12-15,Pack Pro,Proposition,0
+LD-100199,2025-02-05,Facebook Ads,Services,51-200,Chef de Projet,Cameroun,Douala,145000,9,2025-02-15,Pack Pro,Contacté,1
+LD-100200,2025-11-17,LinkedIn,Tech,11-50,Manager Opérations,Cameroun,Yaoundé,669000,6,2025-11-25,Pack Starter,Contacté,1
+LD-100201,2025-11-20,Emailing,Industrie,11-50,Autre,Cameroun,Douala,508000,4,2025-11-26,Pack Starter,Proposition,1
+LD-100202,2025-07-29,Salon,Finance,500+,Autre,Cameroun,Yaoundé,50000,10,2025-11-25,Pack Pro,Gagné,1
+LD-100203,2025-07-12,Google Ads,Finance,11-50,Responsable Achats,Cameroun,Buea,78000,7,2025-11-04,Pack Pro,RDV pris,0
+LD-100204,2025-05-07,Facebook Ads,Éducation,51-200,DRH,Cameroun,Douala,326000,2,2025-09-03,Pack Starter,RDV pris,0
+LD-100205,2025-08-19,Site Web,Services,51-200,DRH,Cameroun,Garoua,265000,1,2025-09-23,Pack Entreprise,Proposition,0
+LD-100206,2025-02-15,Emailing,Services,201-500,DG,Cameroun,Yaoundé,112000,7,2025-03-16,Pack Starter,Perdu,0
+LD-100207,2025-07-25,Facebook Ads,Retail,201-500,Responsable Achats,Cameroun,Yaoundé,700000,3,2025-10-31,Pack Starter,Perdu,0
+LD-100208,2025-11-27,Emailing,Finance,11-50,DG,Cameroun,Douala,406000,5,2025-12-08,Pack Starter,RDV pris,0
+LD-100209,2025-12-01,Facebook Ads,Éducation,1-10,DAF,Cameroun,Douala,435000,3,2025-12-26,Pack Pro,Gagné,1
+LD-100210,2025-01-24,Facebook Ads,Santé,1-10,DRH,Cameroun,Douala,225000,6,2025-09-25,Pack Starter,RDV pris,0
+LD-100211,2025-11-26,Salon,Industrie,51-200,DAF,Cameroun,Kribi,480000,5,2026-01-06,Pack Pro,Gagné,1
+LD-100212,2025-02-02,LinkedIn,Tech,201-500,Chef de Projet,Cameroun,Yaoundé,282000,3,2025-07-22,Pack Starter,Gagné,1
+LD-100213,2025-10-04,Google Ads,Finance,11-50,DAF,Cameroun,Douala,299000,2,2025-10-04,Pack Pro,Perdu,0
+LD-100214,2025-12-10,Site Web,Tech,1-10,Autre,Cameroun,Douala,460000,12,2025-12-19,Pack Pro,Gagné,1
+LD-100215,2025-09-25,Emailing,Tech,1-10,DRH,Cameroun,Douala,57000,5,2025-12-28,Pack Starter,Proposition,0
+LD-100216,2025-06-04,Facebook Ads,Services,11-50,DAF,Cameroun,Douala,637000,2,2025-10-01,Pack Entreprise,Perdu,0
+LD-100217,2025-08-11,LinkedIn,Finance,201-500,DG,Cameroun,Yaoundé,383000,8,2025-11-15,Pack Starter,Proposition,1
+LD-100218,2025-04-03,Salon,Retail,1-10,Chef de Projet,Cameroun,Douala,581000,4,2025-08-11,Pack Starter,Proposition,0
+LD-100219,2025-06-05,LinkedIn,Finance,51-200,DRH,Cameroun,Yaoundé,156000,4,2025-07-11,Pack Pro,RDV pris,0
+LD-100220,2025-08-21,Site Web,Retail,51-200,Manager Opérations,Cameroun,Yaoundé,184000,7,2025-12-29,Pack Pro,RDV pris,0
+LD-100221,2025-05-27,Referral,Finance,500+,DAF,Cameroun,Yaoundé,141000,9,2025-11-22,Pack Starter,Contacté,1
+LD-100222,2025-01-25,Facebook Ads,Finance,1-10,Autre,Cameroun,Bafoussam,395000,1,2026-01-12,Pack Pro,Nouveau,0
+LD-100223,2025-08-17,Facebook Ads,Industrie,500+,DAF,Cameroun,Douala,362000,4,2025-12-23,Pack Starter,Perdu,0
+LD-100224,2025-11-19,Emailing,Retail,51-200,Responsable Achats,Cameroun,Yaoundé,266000,6,2025-12-05,Pack Pro,Perdu,0
+LD-100225,2025-08-18,Site Web,Industrie,51-200,Autre,Cameroun,Yaoundé,167000,8,2025-09-24,Pack Pro,Gagné,1
+LD-100226,2025-03-14,Facebook Ads,Éducation,1-10,DRH,Cameroun,Douala,122000,7,2025-05-29,Pack Entreprise,Contacté,0
+LD-100227,2025-10-26,Facebook Ads,Santé,11-50,DRH,Cameroun,Douala,341000,9,2026-01-07,Pack Pro,Nouveau,0
+LD-100228,2025-02-02,Salon,Retail,51-200,Autre,Cameroun,Douala,266000,6,2025-08-13,Pack Pro,Contacté,1
+LD-100229,2025-06-13,Facebook Ads,Retail,11-50,DRH,Cameroun,Douala,227000,7,2025-09-18,Pack Pro,Perdu,0
+LD-100230,2025-06-09,Facebook Ads,Services,11-50,DG,Cameroun,Douala,628000,2,2026-01-07,Pack Starter,RDV pris,0
+LD-100231,2025-09-20,Emailing,Retail,11-50,Manager Opérations,Cameroun,Douala,335000,5,2025-11-28,Pack Starter,Gagné,1
+LD-100232,2025-02-12,Salon,Tech,11-50,DG,Cameroun,Yaoundé,579000,1,2025-12-14,Pack Entreprise,Contacté,0
+LD-100233,2025-12-31,Emailing,Services,1-10,Autre,Cameroun,Douala,254000,3,2026-01-13,Pack Starter,RDV pris,0
+LD-100234,2025-09-27,Referral,Industrie,11-50,Chef de Projet,Cameroun,Douala,394000,6,2025-10-05,Pack Pro,Perdu,0
+LD-100235,2025-08-14,Google Ads,Éducation,1-10,Manager Opérations,Cameroun,Douala,340000,7,2025-10-08,Pack Starter,Contacté,0
+LD-100236,2025-07-24,Site Web,Finance,201-500,DRH,Cameroun,Douala,50000,11,2025-11-28,Pack Pro,Gagné,1
+LD-100237,2025-07-25,Google Ads,Services,500+,Chef de Projet,Cameroun,Kribi,607000,4,2025-12-12,Pack Starter,RDV pris,1
+LD-100238,2025-11-21,Google Ads,Finance,1-10,Chef de Projet,Cameroun,Douala,326000,9,2025-11-29,Pack Entreprise,Gagné,1
+LD-100239,2025-10-23,Emailing,Éducation,1-10,DG,Cameroun,Douala,484000,5,2025-11-18,Pack Pro,Nouveau,0
+LD-100240,2025-12-10,Referral,Retail,1-10,Autre,Cameroun,Douala,215000,7,2025-12-29,Pack Starter,Gagné,1
+LD-100241,2025-06-19,Emailing,Retail,11-50,Manager Opérations,Cameroun,Douala,320000,9,2025-12-03,Pack Pro,RDV pris,0
+LD-100242,2025-09-08,Facebook Ads,Santé,201-500,Chef de Projet,Cameroun,Yaoundé,194000,5,2025-09-22,Pack Pro,Gagné,1
+LD-100243,2025-06-22,Site Web,Santé,11-50,DRH,Cameroun,Yaoundé,572000,5,2025-10-23,Pack Starter,Gagné,1
+LD-100244,2025-06-13,LinkedIn,Tech,1-10,DAF,Cameroun,Douala,406000,6,2025-08-15,Pack Starter,Contacté,0
+LD-100245,2025-05-03,Referral,Industrie,1-10,Chef de Projet,Cameroun,Yaoundé,416000,5,2025-06-27,Pack Pro,Perdu,0
+LD-100246,2025-06-28,Site Web,Industrie,1-10,Chef de Projet,Cameroun,Douala,594000,4,2025-10-09,Pack Pro,Gagné,1
+LD-100247,2025-05-23,Google Ads,Industrie,201-500,Responsable Achats,Cameroun,Bafoussam,558000,4,2025-08-28,Pack Starter,Gagné,1
+LD-100248,2025-06-14,Referral,Santé,51-200,DG,Cameroun,Yaoundé,488000,5,2025-10-28,Pack Entreprise,Gagné,1
+LD-100249,2025-05-21,Referral,Finance,11-50,Autre,Cameroun,Douala,94000,7,2025-08-04,Pack Starter,Contacté,1
+LD-100250,2025-06-03,Salon,Retail,11-50,DRH,Cameroun,Yaoundé,225000,6,2025-12-05,Pack Starter,Contacté,1
+LD-100251,2025-09-20,Emailing,Santé,500+,Responsable Achats,Cameroun,Bafoussam,169000,7,2025-09-29,Pack Pro,Contacté,1
+LD-100252,2025-10-16,Referral,Retail,11-50,Chef de Projet,Cameroun,Douala,481000,6,2026-01-01,Pack Starter,Gagné,1
+LD-100253,2025-04-02,Facebook Ads,Industrie,201-500,DG,Cameroun,Kribi,381000,6,2025-04-10,Pack Starter,Gagné,1
+LD-100254,2025-09-11,Facebook Ads,Finance,201-500,DG,Cameroun,Garoua,100000,6,2025-12-11,Pack Pro,Contacté,1
+LD-100255,2025-06-28,Site Web,Finance,11-50,DG,Cameroun,Douala,316000,10,2025-09-05,Pack Starter,Proposition,1
+LD-100256,2025-11-03,Site Web,Retail,201-500,Autre,Cameroun,Yaoundé,81000,4,2025-11-30,Pack Starter,Nouveau,0
+LD-100257,2025-08-09,Site Web,Finance,1-10,Responsable Achats,Cameroun,Yaoundé,340000,4,2025-08-12,Pack Pro,Perdu,0
+LD-100258,2025-07-05,Facebook Ads,Tech,51-200,Chef de Projet,Cameroun,Douala,52000,7,2025-11-17,Pack Pro,Gagné,1
+LD-100259,2025-05-31,Google Ads,Industrie,1-10,Autre,Cameroun,Douala,445000,10,2025-07-07,Pack Pro,Nouveau,0
+LD-100260,2025-07-06,Salon,Industrie,11-50,Chef de Projet,Cameroun,Bafoussam,418000,6,2025-11-09,Pack Pro,Nouveau,0
+LD-100261,2025-09-04,Salon,Finance,1-10,Manager Opérations,Cameroun,Yaoundé,693000,8,2025-12-08,Pack Pro,Perdu,0
+LD-100262,2025-01-28,Facebook Ads,Services,1-10,Manager Opérations,Cameroun,Douala,503000,7,2025-11-20,Pack Starter,Nouveau,0
+LD-100263,2025-07-11,LinkedIn,Industrie,1-10,Responsable Achats,Cameroun,Douala,274000,6,2025-11-20,Pack Pro,Nouveau,0
+LD-100264,2025-03-25,Facebook Ads,Finance,11-50,Manager Opérations,Cameroun,Douala,497000,4,2025-06-21,Pack Starter,Perdu,0
+LD-100265,2025-04-20,LinkedIn,Finance,51-200,Autre,Cameroun,Garoua,98000,11,2025-11-04,Pack Starter,Perdu,0
+LD-100266,2025-06-24,Google Ads,Santé,11-50,Chef de Projet,Cameroun,Yaoundé,177000,6,2025-12-09,Pack Pro,RDV pris,1
+LD-100267,2025-02-25,Facebook Ads,Services,11-50,Manager Opérations,Cameroun,Douala,410000,2,2025-06-07,Pack Pro,RDV pris,0
+LD-100268,2025-11-28,Facebook Ads,Éducation,500+,Responsable Achats,Cameroun,Garoua,50000,11,2025-12-03,Pack Pro,Perdu,0
+LD-100269,2025-02-12,Site Web,Finance,500+,Autre,Cameroun,Bafoussam,343000,9,2025-12-08,Pack Starter,RDV pris,0
+LD-100270,2025-03-10,Salon,Industrie,1-10,DAF,Cameroun,Douala,166000,3,2025-04-24,Pack Starter,RDV pris,0
+LD-100271,2025-07-14,Site Web,Retail,11-50,Autre,Cameroun,Douala,368000,8,2025-10-31,Pack Pro,Perdu,0
+LD-100272,2025-04-22,Google Ads,Industrie,51-200,DRH,Cameroun,Yaoundé,156000,5,2025-06-24,Pack Pro,RDV pris,1
+LD-100273,2025-07-08,Google Ads,Finance,51-200,Chef de Projet,Cameroun,Douala,426000,8,2025-07-31,Pack Pro,RDV pris,1
+LD-100274,2025-10-08,Google Ads,Finance,11-50,Autre,Cameroun,Douala,353000,7,2025-12-23,Pack Starter,Contacté,1
+LD-100275,2025-03-28,LinkedIn,Finance,51-200,Manager Opérations,Cameroun,Yaoundé,602000,8,2025-05-08,Pack Starter,RDV pris,1
+LD-100276,2025-10-16,Google Ads,Finance,1-10,DRH,Cameroun,Garoua,351000,2,2025-12-15,Pack Pro,RDV pris,0
+LD-100277,2025-09-21,Salon,Tech,11-50,Autre,Cameroun,Douala,212000,4,2025-12-09,Pack Pro,Contacté,1
+LD-100278,2025-07-08,Salon,Tech,51-200,Responsable Achats,Cameroun,Bafoussam,306000,6,2025-07-19,Pack Starter,Contacté,1
+LD-100279,2025-03-15,Emailing,Finance,51-200,Responsable Achats,Cameroun,Garoua,108000,6,2025-05-06,Pack Starter,Gagné,1
+LD-100280,2025-08-27,Google Ads,Tech,201-500,Manager Opérations,Cameroun,Douala,423000,11,2025-12-16,Pack Starter,Contacté,1
+LD-100281,2025-07-18,LinkedIn,Éducation,1-10,Manager Opérations,Cameroun,Douala,456000,7,2025-10-17,Pack Starter,Nouveau,0
+LD-100282,2025-12-29,Google Ads,Éducation,1-10,Chef de Projet,Cameroun,Yaoundé,794000,8,2025-12-30,Pack Pro,Contacté,1
+LD-100283,2025-12-02,Facebook Ads,Industrie,1-10,DAF,Cameroun,Yaoundé,238000,6,2026-01-13,Pack Starter,Contacté,1
+LD-100284,2025-12-24,Referral,Finance,1-10,Manager Opérations,Cameroun,Douala,302000,6,2025-12-29,Pack Pro,Perdu,0
+LD-100285,2025-12-18,LinkedIn,Retail,1-10,Autre,Cameroun,Yaoundé,246000,8,2025-12-18,Pack Pro,Contacté,0
+LD-100286,2025-03-03,Salon,Services,11-50,DG,Cameroun,Yaoundé,388000,4,2025-12-20,Pack Entreprise,Contacté,1
+LD-100287,2025-03-13,Facebook Ads,Services,11-50,Manager Opérations,Cameroun,Yaoundé,419000,5,2025-03-18,Pack Entreprise,Perdu,0
+LD-100288,2025-03-20,Site Web,Santé,51-200,Chef de Projet,Cameroun,Yaoundé,340000,5,2025-09-02,Pack Starter,Gagné,1
+LD-100289,2025-12-24,Site Web,Retail,11-50,Autre,Cameroun,Douala,546000,7,2026-01-13,Pack Starter,Gagné,1
+LD-100290,2025-12-16,Google Ads,Éducation,1-10,Manager Opérations,Cameroun,Douala,239000,10,2026-01-01,Pack Starter,Gagné,1
+LD-100291,2025-10-03,Emailing,Santé,51-200,Autre,Cameroun,Douala,528000,12,2025-12-02,Pack Pro,RDV pris,1
+LD-100292,2025-06-22,Google Ads,Services,1-10,DRH,Cameroun,Buea,447000,7,2025-09-09,Pack Starter,Gagné,1
+LD-100293,2025-09-14,Salon,Éducation,201-500,Responsable Achats,Cameroun,Garoua,348000,4,2025-09-29,Pack Starter,Gagné,1
+LD-100294,2025-07-20,Emailing,Finance,1-10,Autre,Cameroun,Yaoundé,293000,6,2025-10-29,Pack Starter,Gagné,1
+LD-100295,2025-11-12,Salon,Finance,11-50,Autre,Cameroun,Douala,787000,11,2026-01-07,Pack Starter,Gagné,1
+LD-100296,2025-04-22,Salon,Tech,201-500,Manager Opérations,Cameroun,Yaoundé,203000,9,2025-05-16,Pack Pro,Gagné,1
+LD-100297,2025-09-21,Google Ads,Santé,11-50,Manager Opérations,Cameroun,Douala,404000,8,2025-12-31,Pack Pro,Proposition,1
+LD-100298,2025-12-20,Salon,Services,51-200,Manager Opérations,Cameroun,Douala,215000,11,2025-12-30,Pack Pro,Contacté,1
+LD-100299,2025-04-18,Referral,Industrie,51-200,DG,Cameroun,Douala,671000,6,2025-09-10,Pack Entreprise,Gagné,1
+LD-100300,2025-02-19,Facebook Ads,Retail,1-10,Autre,Cameroun,Bafoussam,510000,7,2025-04-14,Pack Starter,Contacté,1
+LD-100301,2026-01-08,Facebook Ads,Services,51-200,Autre,Cameroun,Douala,228000,10,2026-01-11,Pack Starter,Gagné,1
+LD-100302,2025-08-08,Salon,Industrie,201-500,Manager Opérations,Cameroun,Yaoundé,442000,7,2025-09-05,Pack Starter,RDV pris,1
+LD-100303,2025-03-18,Referral,Éducation,500+,DRH,Cameroun,Kribi,396000,4,2025-06-08,Pack Pro,RDV pris,1
+LD-100304,2025-05-01,LinkedIn,Services,11-50,Responsable Achats,Cameroun,Yaoundé,257000,5,2025-11-03,Pack Pro,Gagné,1
+LD-100305,2025-03-08,Site Web,Industrie,11-50,DAF,Cameroun,Douala,486000,10,2025-03-23,Pack Starter,Gagné,1
+LD-100306,2025-08-15,Referral,Finance,51-200,Chef de Projet,Cameroun,Garoua,420000,6,2025-10-21,Pack Entreprise,RDV pris,1
+LD-100307,2025-08-31,Google Ads,Services,11-50,Manager Opérations,Cameroun,Yaoundé,389000,7,2025-11-19,Pack Starter,Nouveau,0
+LD-100308,2025-04-30,Google Ads,Industrie,1-10,DRH,Cameroun,Douala,342000,4,2025-06-03,Pack Starter,Nouveau,0
+LD-100309,2025-11-19,LinkedIn,Tech,1-10,Chef de Projet,Cameroun,Yaoundé,428000,9,2025-12-05,Pack Pro,Gagné,1
+LD-100310,2025-10-18,Salon,Santé,1-10,Autre,Cameroun,Garoua,391000,7,2025-11-17,Pack Entreprise,Gagné,1
+LD-100311,2025-06-09,LinkedIn,Tech,11-50,DAF,Cameroun,Douala,361000,5,2025-11-01,Pack Pro,RDV pris,0
+LD-100312,2025-05-15,LinkedIn,Retail,1-10,Manager Opérations,Cameroun,Douala,235000,7,2026-01-08,Pack Entreprise,Proposition,0
+LD-100313,2025-12-01,Salon,Santé,1-10,Manager Opérations,Cameroun,Douala,655000,11,2026-01-06,Pack Starter,Contacté,1
+LD-100314,2025-07-12,Referral,Industrie,1-10,DAF,Cameroun,Douala,161000,7,2025-08-16,Pack Pro,RDV pris,1
+LD-100315,2025-09-03,Emailing,Retail,500+,Manager Opérations,Cameroun,Yaoundé,427000,9,2025-09-05,Pack Pro,Contacté,1
+LD-100316,2025-07-15,Facebook Ads,Industrie,1-10,Chef de Projet,Cameroun,Douala,292000,7,2025-07-24,Pack Pro,Perdu,0
+LD-100317,2025-01-30,Salon,Éducation,1-10,DAF,Cameroun,Douala,667000,9,2025-08-25,Pack Starter,Gagné,1
+LD-100318,2025-12-17,LinkedIn,Industrie,11-50,DAF,Cameroun,Douala,187000,5,2025-12-21,Pack Entreprise,Contacté,0
+LD-100319,2025-01-16,Facebook Ads,Industrie,1-10,Autre,Cameroun,Douala,218000,5,2025-04-09,Pack Starter,RDV pris,0
+LD-100320,2025-08-03,Referral,Finance,500+,Responsable Achats,Cameroun,Douala,175000,6,2025-12-19,Pack Starter,RDV pris,1
+LD-100321,2025-04-07,Referral,Finance,201-500,Chef de Projet,Cameroun,Yaoundé,408000,5,2025-12-09,Pack Entreprise,Gagné,1
+LD-100322,2025-08-12,LinkedIn,Retail,11-50,Chef de Projet,Cameroun,Douala,103000,7,2025-12-20,Pack Entreprise,Contacté,1
+LD-100323,2025-09-22,Salon,Retail,11-50,Autre,Cameroun,Douala,264000,6,2025-10-20,Pack Entreprise,RDV pris,0
+LD-100324,2025-04-08,Google Ads,Retail,11-50,Chef de Projet,Cameroun,Bafoussam,50000,1,2025-09-29,Pack Entreprise,Gagné,1
+LD-100325,2025-05-08,Facebook Ads,Tech,1-10,Autre,Cameroun,Kribi,393000,6,2025-10-08,Pack Starter,Nouveau,0
+LD-100326,2025-11-22,Google Ads,Santé,1-10,Chef de Projet,Cameroun,Douala,260000,7,2025-12-01,Pack Entreprise,RDV pris,0
+LD-100327,2025-05-02,Google Ads,Tech,1-10,Manager Opérations,Cameroun,Douala,82000,5,2025-09-21,Pack Starter,Nouveau,0
+LD-100328,2025-04-14,Referral,Tech,1-10,Responsable Achats,Cameroun,Douala,545000,3,2025-09-05,Pack Pro,RDV pris,0
+LD-100329,2025-08-25,Emailing,Santé,11-50,Responsable Achats,Cameroun,Douala,115000,6,2025-10-20,Pack Starter,Contacté,0
+LD-100330,2025-02-11,Salon,Éducation,1-10,Responsable Achats,Cameroun,Douala,493000,6,2025-10-22,Pack Pro,Perdu,0
+LD-100331,2025-05-25,Facebook Ads,Services,1-10,DAF,Cameroun,Buea,224000,13,2025-10-30,Pack Pro,Contacté,1
+LD-100332,2025-09-14,Google Ads,Tech,11-50,Manager Opérations,Cameroun,Yaoundé,638000,8,2025-11-17,Pack Pro,Nouveau,0
+LD-100333,2026-01-10,Facebook Ads,Finance,11-50,Responsable Achats,Cameroun,Douala,485000,8,2026-01-12,Pack Starter,Perdu,0
+LD-100334,2025-05-13,Referral,Santé,1-10,DG,Cameroun,Buea,169000,5,2025-11-16,Pack Starter,Gagné,1
+LD-100335,2025-10-29,Google Ads,Industrie,1-10,DRH,Cameroun,Douala,185000,15,2025-12-11,Pack Starter,Proposition,1
+LD-100336,2025-04-13,LinkedIn,Services,1-10,Chef de Projet,Cameroun,Douala,459000,9,2025-06-25,Pack Starter,Proposition,1
+LD-100337,2025-07-06,Salon,Tech,1-10,Manager Opérations,Cameroun,Douala,303000,6,2025-11-28,Pack Pro,Contacté,0
+LD-100338,2025-07-28,Referral,Finance,201-500,Autre,Cameroun,Douala,320000,4,2025-11-26,Pack Starter,RDV pris,1
+LD-100339,2025-11-15,Google Ads,Services,201-500,Manager Opérations,Cameroun,Garoua,579000,8,2026-01-13,Pack Pro,Gagné,1
+LD-100340,2025-04-30,Google Ads,Santé,11-50,Autre,Cameroun,Douala,215000,11,2025-06-07,Pack Starter,Gagné,1
+LD-100341,2025-11-14,Referral,Services,11-50,Chef de Projet,Cameroun,Yaoundé,366000,5,2025-12-09,Pack Starter,Gagné,1
+LD-100342,2025-08-14,LinkedIn,Finance,51-200,DG,Cameroun,Douala,522000,8,2026-01-02,Pack Pro,Proposition,1
+LD-100343,2025-03-15,Facebook Ads,Santé,51-200,Autre,Cameroun,Garoua,496000,9,2025-08-18,Pack Starter,Contacté,0
+LD-100344,2025-02-12,Emailing,Éducation,1-10,DG,Cameroun,Yaoundé,321000,8,2025-12-25,Pack Starter,Gagné,1
+LD-100345,2025-01-18,LinkedIn,Finance,1-10,Manager Opérations,Cameroun,Douala,298000,5,2025-01-22,Pack Starter,Perdu,0
+LD-100346,2025-01-30,Google Ads,Retail,11-50,Chef de Projet,Cameroun,Douala,50000,4,2025-02-11,Pack Starter,Nouveau,0
+LD-100347,2025-06-25,Facebook Ads,Éducation,11-50,Responsable Achats,Cameroun,Garoua,160000,6,2025-12-03,Pack Pro,Contacté,1
+LD-100348,2025-11-02,Google Ads,Industrie,1-10,Manager Opérations,Cameroun,Douala,407000,5,2025-11-28,Pack Starter,Gagné,1
+LD-100349,2025-03-14,Google Ads,Services,1-10,Responsable Achats,Cameroun,Douala,325000,3,2025-08-20,Pack Starter,Nouveau,0
+LD-100350,2025-03-28,Google Ads,Industrie,11-50,DG,Cameroun,Garoua,363000,4,2025-07-30,Pack Pro,Contacté,1
+LD-100351,2025-01-18,LinkedIn,Éducation,1-10,DG,Cameroun,Douala,537000,6,2025-06-14,Pack Pro,Perdu,0
+LD-100352,2025-05-22,Google Ads,Finance,11-50,DG,Cameroun,Douala,136000,8,2025-12-30,Pack Pro,Contacté,1
+LD-100353,2025-11-23,Emailing,Services,51-200,DG,Cameroun,Douala,307000,3,2025-11-27,Pack Starter,RDV pris,0
+LD-100354,2025-07-14,Site Web,Industrie,11-50,Chef de Projet,Cameroun,Douala,384000,3,2025-12-03,Pack Entreprise,Proposition,1
+LD-100355,2025-08-03,Facebook Ads,Services,1-10,Manager Opérations,Cameroun,Douala,223000,10,2025-12-26,Pack Starter,RDV pris,1
+LD-100356,2025-03-13,Facebook Ads,Éducation,1-10,Manager Opérations,Cameroun,Douala,608000,8,2025-09-30,Pack Starter,Proposition,1
+LD-100357,2025-08-24,Salon,Finance,201-500,Chef de Projet,Cameroun,Douala,514000,7,2025-10-19,Pack Entreprise,Proposition,1
+LD-100358,2025-09-16,Site Web,Services,11-50,DG,Cameroun,Douala,402000,7,2025-10-05,Pack Pro,RDV pris,1
+LD-100359,2025-12-15,Emailing,Industrie,1-10,DRH,Cameroun,Douala,673000,4,2026-01-04,Pack Pro,RDV pris,1
+LD-100360,2025-03-15,Facebook Ads,Santé,1-10,Chef de Projet,Cameroun,Buea,80000,6,2025-08-04,Pack Entreprise,Perdu,0
+LD-100361,2025-04-14,Google Ads,Santé,201-500,Autre,Cameroun,Yaoundé,349000,6,2025-05-25,Pack Starter,Proposition,0
+LD-100362,2025-12-29,Facebook Ads,Éducation,51-200,Manager Opérations,Cameroun,Douala,416000,11,2026-01-03,Pack Pro,Gagné,1
+LD-100363,2025-08-09,Emailing,Services,201-500,DG,Cameroun,Douala,185000,4,2026-01-07,Pack Pro,Nouveau,0
+LD-100364,2025-07-23,LinkedIn,Services,51-200,Chef de Projet,Cameroun,Yaoundé,404000,7,2025-09-07,Pack Starter,Proposition,1
+LD-100365,2025-07-27,LinkedIn,Services,11-50,Autre,Cameroun,Douala,151000,6,2025-08-26,Pack Starter,Proposition,1
+LD-100366,2025-02-13,LinkedIn,Retail,11-50,Responsable Achats,Cameroun,Douala,474000,1,2025-09-29,Pack Starter,Contacté,1
+LD-100367,2025-11-20,Google Ads,Éducation,1-10,DRH,Cameroun,Yaoundé,540000,5,2025-11-30,Pack Entreprise,Gagné,1
+LD-100368,2025-09-24,LinkedIn,Santé,51-200,DG,Cameroun,Douala,399000,6,2026-01-05,Pack Starter,Contacté,1
+LD-100369,2025-11-09,Facebook Ads,Industrie,51-200,Manager Opérations,Cameroun,Yaoundé,50000,9,2026-01-04,Pack Starter,Contacté,0
+LD-100370,2025-10-17,Referral,Santé,1-10,Autre,Cameroun,Garoua,176000,6,2026-01-12,Pack Pro,Perdu,0
+LD-100371,2025-02-17,Salon,Santé,201-500,Chef de Projet,Cameroun,Bafoussam,452000,2,2025-12-16,Pack Pro,Contacté,1
+LD-100372,2025-02-05,Referral,Industrie,11-50,Responsable Achats,Cameroun,Douala,354000,7,2025-04-29,Pack Starter,Contacté,1
+LD-100373,2025-12-28,Google Ads,Éducation,1-10,Chef de Projet,Cameroun,Douala,50000,3,2025-12-31,Pack Pro,Contacté,1
+LD-100374,2025-05-28,Emailing,Retail,11-50,Autre,Cameroun,Douala,574000,6,2025-08-15,Pack Pro,Perdu,0
+LD-100375,2025-10-21,Referral,Services,201-500,Manager Opérations,Cameroun,Yaoundé,375000,8,2025-11-29,Pack Pro,Contacté,1
+LD-100376,2025-11-04,Facebook Ads,Retail,201-500,Autre,Cameroun,Garoua,203000,5,2026-01-05,Pack Starter,Proposition,1
+LD-100377,2025-09-29,Facebook Ads,Éducation,11-50,Responsable Achats,Cameroun,Buea,529000,7,2025-12-16,Pack Starter,Gagné,1
+LD-100378,2025-11-04,Referral,Santé,500+,Responsable Achats,Cameroun,Douala,228000,5,2025-12-19,Pack Pro,RDV pris,1
+LD-100379,2025-07-19,Google Ads,Industrie,201-500,Manager Opérations,Cameroun,Bafoussam,226000,3,2025-12-23,Pack Starter,Perdu,0
+LD-100380,2025-01-16,Facebook Ads,Éducation,201-500,Manager Opérations,Cameroun,Douala,415000,6,2025-09-07,Pack Pro,Gagné,1
+LD-100381,2025-06-14,Facebook Ads,Retail,201-500,Autre,Cameroun,Bafoussam,671000,6,2025-09-03,Pack Starter,Contacté,1
+LD-100382,2025-04-25,Facebook Ads,Finance,11-50,Manager Opérations,Cameroun,Douala,642000,5,2025-08-12,Pack Pro,Perdu,0
+LD-100383,2025-07-18,Google Ads,Services,51-200,Responsable Achats,Cameroun,Douala,415000,4,2025-10-19,Pack Entreprise,RDV pris,0
+LD-100384,2026-01-08,LinkedIn,Tech,11-50,Responsable Achats,Cameroun,Douala,433000,5,2026-01-08,Pack Pro,Gagné,1
+LD-100385,2025-12-14,Facebook Ads,Éducation,51-200,Manager Opérations,Cameroun,Buea,492000,9,2026-01-05,Pack Entreprise,Contacté,1
+LD-100386,2025-10-08,Referral,Industrie,1-10,Responsable Achats,Cameroun,Douala,124000,4,2025-12-10,Pack Entreprise,RDV pris,0
+LD-100387,2025-10-17,Google Ads,Finance,51-200,Chef de Projet,Cameroun,Douala,466000,7,2025-12-21,Pack Starter,Gagné,1
+LD-100388,2025-03-14,Google Ads,Éducation,500+,Responsable Achats,Cameroun,Douala,218000,7,2025-08-24,Pack Starter,RDV pris,1
+LD-100389,2025-03-12,Google Ads,Finance,11-50,Responsable Achats,Cameroun,Douala,407000,2,2025-11-08,Pack Entreprise,Contacté,1
+LD-100390,2025-03-09,Salon,Industrie,500+,Chef de Projet,Cameroun,Buea,309000,7,2025-12-29,Pack Entreprise,RDV pris,1
+LD-100391,2025-05-26,Site Web,Tech,11-50,DG,Cameroun,Douala,440000,8,2025-10-05,Pack Entreprise,Nouveau,0
+LD-100392,2025-06-25,LinkedIn,Industrie,1-10,Chef de Projet,Cameroun,Douala,371000,7,2025-09-23,Pack Pro,Perdu,0
+LD-100393,2025-05-22,Facebook Ads,Retail,1-10,Manager Opérations,Cameroun,Yaoundé,50000,4,2025-06-15,Pack Starter,Contacté,0
+LD-100394,2025-08-18,Google Ads,Retail,51-200,Manager Opérations,Cameroun,Douala,382000,7,2025-12-12,Pack Entreprise,Gagné,1
+LD-100395,2025-05-15,Facebook Ads,Tech,11-50,Chef de Projet,Cameroun,Douala,466000,7,2025-12-21,Pack Entreprise,Contacté,1
+LD-100396,2025-03-30,Emailing,Finance,11-50,Chef de Projet,Cameroun,Douala,430000,9,2025-10-18,Pack Pro,RDV pris,0
+LD-100397,2025-04-11,Facebook Ads,Éducation,51-200,Autre,Cameroun,Douala,332000,6,2025-12-07,Pack Entreprise,RDV pris,0
+LD-100398,2025-06-04,Site Web,Tech,11-50,Responsable Achats,Cameroun,Douala,646000,5,2025-12-13,Pack Pro,RDV pris,1
+LD-100399,2025-12-23,LinkedIn,Tech,11-50,Responsable Achats,Cameroun,Douala,406000,8,2026-01-09,Pack Entreprise,Gagné,1
+LD-100400,2025-04-25,LinkedIn,Éducation,201-500,Chef de Projet,Cameroun,Douala,429000,5,2025-09-04,Pack Starter,Gagné,1
+LD-100401,2025-09-02,Emailing,Tech,51-200,Manager Opérations,Cameroun,Yaoundé,538000,14,2025-09-15,Pack Entreprise,Contacté,1
+LD-100402,2025-04-18,Facebook Ads,Tech,51-200,Chef de Projet,Cameroun,Bafoussam,415000,3,2025-04-18,Pack Starter,Nouveau,0
+LD-100403,2025-07-01,Salon,Tech,51-200,Manager Opérations,Cameroun,Garoua,188000,3,2025-08-10,Pack Starter,Gagné,1
+LD-100404,2025-02-27,Facebook Ads,Santé,500+,Chef de Projet,Cameroun,Douala,50000,10,2025-07-15,Pack Starter,Proposition,1
+LD-100405,2025-09-12,Emailing,Services,1-10,DRH,Cameroun,Douala,264000,7,2025-12-13,Pack Pro,RDV pris,1
+LD-100406,2025-02-08,LinkedIn,Services,1-10,Manager Opérations,Cameroun,Kribi,487000,4,2025-07-12,Pack Starter,Contacté,1
+LD-100407,2025-03-12,Facebook Ads,Éducation,1-10,DAF,Cameroun,Yaoundé,286000,6,2025-03-19,Pack Entreprise,Contacté,0
+LD-100408,2025-09-15,Emailing,Retail,11-50,Responsable Achats,Cameroun,Douala,494000,10,2025-10-10,Pack Pro,RDV pris,1
+LD-100409,2025-07-22,Facebook Ads,Éducation,51-200,Chef de Projet,Cameroun,Douala,377000,7,2026-01-10,Pack Entreprise,Nouveau,0
+LD-100410,2025-07-04,Facebook Ads,Tech,51-200,Manager Opérations,Cameroun,Douala,582000,6,2026-01-11,Pack Starter,Contacté,1
+LD-100411,2025-04-09,Salon,Santé,11-50,Responsable Achats,Cameroun,Douala,297000,9,2025-07-23,Pack Starter,Gagné,1
+LD-100412,2025-05-08,Google Ads,Éducation,1-10,Autre,Cameroun,Douala,434000,10,2025-11-26,Pack Pro,Proposition,1
+LD-100413,2025-03-09,Emailing,Industrie,51-200,Chef de Projet,Cameroun,Douala,441000,8,2025-10-18,Pack Pro,Contacté,0
+LD-100414,2025-09-01,Referral,Finance,500+,Manager Opérations,Cameroun,Buea,620000,11,2026-01-04,Pack Pro,Contacté,1
+LD-100415,2025-07-14,Referral,Tech,1-10,Autre,Cameroun,Yaoundé,50000,10,2025-12-24,Pack Pro,Proposition,1
+LD-100416,2025-08-10,Google Ads,Éducation,1-10,Manager Opérations,Cameroun,Yaoundé,267000,4,2025-11-16,Pack Pro,Contacté,1
+LD-100417,2025-02-16,Facebook Ads,Industrie,1-10,Chef de Projet,Cameroun,Douala,503000,8,2025-06-27,Pack Pro,Nouveau,0
+LD-100418,2025-09-24,Site Web,Tech,11-50,DAF,Cameroun,Yaoundé,628000,7,2025-12-03,Pack Entreprise,Nouveau,0
+LD-100419,2025-06-14,Facebook Ads,Finance,1-10,DRH,Cameroun,Yaoundé,393000,8,2025-08-21,Pack Pro,Proposition,1
+LD-100420,2025-12-01,LinkedIn,Éducation,11-50,Responsable Achats,Cameroun,Douala,297000,7,2025-12-16,Pack Pro,RDV pris,1
+LD-100421,2025-03-10,Google Ads,Finance,51-200,DAF,Cameroun,Yaoundé,486000,8,2025-09-14,Pack Starter,Gagné,1
+LD-100422,2025-08-27,Google Ads,Santé,11-50,Manager Opérations,Cameroun,Yaoundé,506000,9,2025-11-14,Pack Starter,Gagné,1
+LD-100423,2025-09-12,LinkedIn,Industrie,11-50,DRH,Cameroun,Bafoussam,285000,4,2025-11-23,Pack Starter,RDV pris,0
+LD-100424,2025-06-15,Salon,Retail,1-10,Chef de Projet,Cameroun,Douala,409000,7,2025-09-04,Pack Pro,RDV pris,0
+LD-100425,2025-07-16,Salon,Éducation,201-500,DRH,Cameroun,Garoua,562000,10,2025-09-28,Pack Pro,Proposition,0
+LD-100426,2025-03-11,Emailing,Éducation,11-50,DAF,Cameroun,Douala,690000,10,2025-03-14,Pack Starter,Nouveau,0
+LD-100427,2025-07-04,Google Ads,Services,11-50,Autre,Cameroun,Douala,484000,7,2025-10-28,Pack Pro,Proposition,1
+LD-100428,2025-07-09,Google Ads,Services,1-10,Chef de Projet,Cameroun,Douala,358000,6,2025-10-25,Pack Starter,Perdu,0
+LD-100429,2025-12-06,Facebook Ads,Santé,51-200,Autre,Cameroun,Douala,340000,2,2026-01-11,Pack Starter,RDV pris,1
+LD-100430,2026-01-06,Salon,Finance,201-500,Manager Opérations,Cameroun,Douala,450000,10,2026-01-10,Pack Entreprise,Gagné,1
+LD-100431,2025-08-21,Google Ads,Éducation,1-10,DG,Cameroun,Douala,329000,5,2025-10-28,Pack Starter,Proposition,0
+LD-100432,2025-01-15,LinkedIn,Services,1-10,Manager Opérations,Cameroun,Yaoundé,384000,4,2025-02-08,Pack Starter,Contacté,1
+LD-100433,2025-02-14,Facebook Ads,Retail,1-10,Manager Opérations,Cameroun,Douala,160000,6,2025-04-20,Pack Pro,Nouveau,0
+LD-100434,2025-05-30,Salon,Services,51-200,DG,Cameroun,Kribi,583000,8,2025-08-15,Pack Starter,Contacté,0
+LD-100435,2025-05-29,Salon,Santé,500+,Autre,Cameroun,Douala,145000,4,2025-08-23,Pack Pro,Perdu,0
+LD-100436,2025-08-24,Emailing,Tech,11-50,Chef de Projet,Cameroun,Yaoundé,272000,7,2025-10-14,Pack Entreprise,Contacté,0
+LD-100437,2025-11-10,Facebook Ads,Industrie,11-50,Chef de Projet,Cameroun,Buea,368000,2,2025-12-05,Pack Pro,Gagné,1
+LD-100438,2026-01-10,Site Web,Retail,51-200,Manager Opérations,Cameroun,Bafoussam,708000,8,2026-01-13,Pack Pro,RDV pris,1
+LD-100439,2025-09-12,Google Ads,Éducation,51-200,Chef de Projet,Cameroun,Yaoundé,274000,6,2025-09-28,Pack Starter,RDV pris,0
+LD-100440,2025-09-20,Google Ads,Services,1-10,DRH,Cameroun,Yaoundé,230000,5,2025-10-28,Pack Pro,Nouveau,0
+LD-100441,2025-11-05,Google Ads,Tech,1-10,Autre,Cameroun,Douala,251000,7,2025-11-16,Pack Starter,RDV pris,0
+LD-100442,2025-10-11,Google Ads,Tech,11-50,Responsable Achats,Cameroun,Douala,649000,4,2025-11-09,Pack Starter,Gagné,1
+LD-100443,2026-01-04,LinkedIn,Industrie,51-200,DAF,Cameroun,Douala,50000,9,2026-01-10,Pack Entreprise,Contacté,1
+LD-100444,2025-06-06,Google Ads,Services,51-200,DG,Cameroun,Douala,170000,6,2025-06-16,Pack Starter,Contacté,1
+LD-100445,2025-02-10,Google Ads,Santé,51-200,Chef de Projet,Cameroun,Douala,842000,5,2025-06-04,Pack Pro,Contacté,0
+LD-100446,2025-05-07,Referral,Services,201-500,Autre,Cameroun,Douala,456000,13,2025-05-12,Pack Starter,RDV pris,1
+LD-100447,2025-08-03,Emailing,Finance,1-10,Autre,Cameroun,Garoua,151000,4,2026-01-06,Pack Pro,Nouveau,0
+LD-100448,2025-08-14,Referral,Services,11-50,Chef de Projet,Cameroun,Garoua,342000,9,2025-12-03,Pack Starter,Contacté,1
+LD-100449,2025-09-24,LinkedIn,Finance,1-10,Autre,Cameroun,Bafoussam,362000,3,2025-10-21,Pack Starter,Perdu,0
+LD-100450,2025-11-23,Facebook Ads,Retail,201-500,Chef de Projet,Cameroun,Yaoundé,502000,4,2025-12-03,Pack Pro,Gagné,1
+LD-100451,2025-06-10,Salon,Santé,51-200,Responsable Achats,Cameroun,Douala,681000,9,2025-07-01,Pack Pro,Contacté,1
+LD-100452,2025-06-21,Facebook Ads,Tech,1-10,Chef de Projet,Cameroun,Douala,420000,7,2025-09-26,Pack Entreprise,Contacté,1
+LD-100453,2026-01-11,Google Ads,Finance,1-10,DG,Cameroun,Yaoundé,253000,3,2026-01-13,Pack Starter,Contacté,0
+LD-100454,2025-08-15,Facebook Ads,Santé,51-200,DRH,Cameroun,Yaoundé,492000,8,2025-11-11,Pack Pro,Proposition,1
+LD-100455,2025-10-04,Referral,Santé,51-200,Responsable Achats,Cameroun,Douala,224000,5,2026-01-01,Pack Entreprise,Contacté,1
+LD-100456,2025-11-13,Google Ads,Tech,51-200,DRH,Cameroun,Douala,164000,11,2025-12-04,Pack Pro,Contacté,1
+LD-100457,2025-05-03,Referral,Industrie,1-10,Autre,Cameroun,Douala,50000,2,2025-07-13,Pack Pro,RDV pris,0
+LD-100458,2025-07-06,Google Ads,Industrie,201-500,Autre,Cameroun,Douala,68000,3,2025-10-05,Pack Starter,Contacté,1
+LD-100459,2025-05-28,Google Ads,Retail,51-200,Responsable Achats,Cameroun,Douala,189000,5,2025-07-13,Pack Pro,Gagné,1
+LD-100460,2025-04-29,Google Ads,Éducation,51-200,Chef de Projet,Cameroun,Douala,138000,8,2026-01-07,Pack Entreprise,Gagné,1
+LD-100461,2025-01-21,Facebook Ads,Tech,51-200,Responsable Achats,Cameroun,Yaoundé,406000,4,2025-03-28,Pack Pro,Nouveau,0
+LD-100462,2025-03-27,Google Ads,Industrie,201-500,DAF,Cameroun,Buea,134000,8,2025-08-14,Pack Entreprise,Contacté,0
+LD-100463,2025-06-02,Referral,Services,500+,Responsable Achats,Cameroun,Douala,50000,5,2025-09-27,Pack Pro,Contacté,1
+LD-100464,2025-02-28,LinkedIn,Santé,51-200,DRH,Cameroun,Yaoundé,162000,2,2025-03-18,Pack Pro,Nouveau,0
+LD-100465,2025-07-24,Facebook Ads,Santé,11-50,Responsable Achats,Cameroun,Bafoussam,265000,7,2025-10-13,Pack Starter,RDV pris,0
+LD-100466,2025-01-20,Referral,Retail,11-50,DRH,Cameroun,Douala,241000,10,2025-07-02,Pack Pro,RDV pris,1
+LD-100467,2025-04-11,Google Ads,Industrie,201-500,DAF,Cameroun,Yaoundé,624000,8,2025-06-22,Pack Entreprise,Contacté,1
+LD-100468,2025-05-22,Facebook Ads,Éducation,51-200,DRH,Cameroun,Douala,240000,6,2025-06-21,Pack Pro,Contacté,0
+LD-100469,2025-02-19,Facebook Ads,Éducation,1-10,Autre,Cameroun,Yaoundé,509000,2,2025-03-05,Pack Starter,Contacté,1
+LD-100470,2025-07-10,LinkedIn,Éducation,1-10,DG,Cameroun,Douala,347000,9,2025-07-11,Pack Pro,Perdu,0
+LD-100471,2025-04-26,Google Ads,Santé,201-500,Responsable Achats,Cameroun,Garoua,342000,2,2025-08-30,Pack Pro,Perdu,0
+LD-100472,2025-10-02,Referral,Industrie,201-500,Manager Opérations,Cameroun,Buea,200000,4,2025-10-11,Pack Entreprise,Gagné,1
+LD-100473,2025-01-28,Google Ads,Retail,500+,Responsable Achats,Cameroun,Douala,339000,3,2025-12-30,Pack Starter,RDV pris,0
+LD-100474,2025-06-01,Salon,Services,11-50,Manager Opérations,Cameroun,Douala,212000,12,2025-07-26,Pack Starter,Contacté,1
+LD-100475,2025-04-04,Google Ads,Industrie,51-200,DG,Cameroun,Douala,381000,3,2025-10-06,Pack Starter,Proposition,0
+LD-100476,2025-07-30,Referral,Finance,201-500,Chef de Projet,Cameroun,Yaoundé,307000,7,2025-11-20,Pack Starter,RDV pris,0
+LD-100477,2025-03-04,Salon,Finance,11-50,Manager Opérations,Cameroun,Yaoundé,180000,9,2025-08-07,Pack Entreprise,Perdu,0
+LD-100478,2025-12-17,Google Ads,Services,1-10,Chef de Projet,Cameroun,Douala,529000,5,2026-01-10,Pack Starter,Gagné,1
+LD-100479,2025-12-03,Facebook Ads,Tech,500+,Manager Opérations,Cameroun,Bafoussam,427000,4,2025-12-07,Pack Pro,Contacté,0
+LD-100480,2025-07-13,LinkedIn,Industrie,1-10,Manager Opérations,Cameroun,Douala,269000,1,2025-08-25,Pack Starter,Perdu,0
+LD-100481,2025-04-22,Site Web,Finance,51-200,Responsable Achats,Cameroun,Douala,376000,6,2025-06-28,Pack Starter,Nouveau,0
+LD-100482,2025-03-25,Site Web,Finance,51-200,DRH,Cameroun,Douala,335000,6,2025-05-03,Pack Entreprise,Nouveau,0
+LD-100483,2025-08-06,Google Ads,Finance,51-200,Manager Opérations,Cameroun,Douala,194000,4,2025-09-22,Pack Pro,Proposition,1
+LD-100484,2025-05-22,Salon,Éducation,1-10,DG,Cameroun,Douala,363000,5,2025-08-04,Pack Starter,Perdu,0
+LD-100485,2025-06-26,Google Ads,Éducation,51-200,Responsable Achats,Cameroun,Douala,238000,7,2025-11-27,Pack Starter,Proposition,1
+LD-100486,2025-01-29,Facebook Ads,Tech,1-10,Chef de Projet,Cameroun,Douala,180000,7,2025-05-14,Pack Entreprise,Perdu,0
+LD-100487,2025-05-20,Referral,Retail,201-500,DAF,Cameroun,Garoua,58000,6,2025-12-15,Pack Entreprise,Proposition,0
+LD-100488,2025-08-15,LinkedIn,Industrie,1-10,DG,Cameroun,Douala,285000,3,2025-12-10,Pack Starter,Nouveau,0
+LD-100489,2025-01-25,LinkedIn,Retail,51-200,Chef de Projet,Cameroun,Garoua,452000,6,2025-12-10,Pack Pro,RDV pris,0
+LD-100490,2025-12-05,Emailing,Finance,51-200,Responsable Achats,Cameroun,Yaoundé,225000,6,2025-12-09,Pack Starter,Gagné,1
+LD-100491,2025-01-20,Google Ads,Retail,1-10,Autre,Cameroun,Yaoundé,804000,6,2026-01-08,Pack Pro,Gagné,1
+LD-100492,2025-11-18,Referral,Finance,1-10,Autre,Cameroun,Douala,509000,4,2025-12-22,Pack Starter,Contacté,1
+LD-100493,2025-10-01,Google Ads,Industrie,51-200,Autre,Cameroun,Yaoundé,585000,9,2026-01-12,Pack Pro,Gagné,1
+LD-100494,2025-03-20,Facebook Ads,Santé,1-10,Manager Opérations,Cameroun,Douala,493000,6,2025-07-04,Pack Entreprise,Perdu,0
+LD-100495,2025-04-21,Google Ads,Santé,1-10,DRH,Cameroun,Douala,684000,9,2026-01-01,Pack Starter,Contacté,1
+LD-100496,2025-01-25,Site Web,Finance,11-50,Chef de Projet,Cameroun,Douala,208000,5,2025-08-21,Pack Pro,Nouveau,0
+LD-100497,2025-04-16,LinkedIn,Tech,500+,Chef de Projet,Cameroun,Douala,50000,4,2025-05-05,Pack Starter,Gagné,1
+LD-100498,2025-05-27,Facebook Ads,Tech,11-50,Chef de Projet,Cameroun,Buea,270000,4,2025-08-30,Pack Starter,RDV pris,0
+LD-100499,2025-09-09,Referral,Tech,11-50,Responsable Achats,Cameroun,Kribi,450000,5,2025-09-26,Pack Starter,Contacté,0
+LD-100500,2026-01-12,Site Web,Services,500+,DG,Cameroun,Yaoundé,377000,7,2026-01-13,Pack Starter,Gagné,1
+LD-100501,2025-11-29,Site Web,Tech,11-50,DRH,Cameroun,Douala,400000,7,2025-12-13,Pack Entreprise,Gagné,1
+LD-100502,2025-09-27,LinkedIn,Retail,11-50,DAF,Cameroun,Garoua,588000,5,2025-10-21,Pack Starter,Gagné,1
+LD-100503,2025-12-30,Google Ads,Finance,11-50,DAF,Cameroun,Yaoundé,419000,5,2026-01-07,Pack Entreprise,RDV pris,1
+LD-100504,2025-07-13,LinkedIn,Retail,11-50,Autre,Cameroun,Douala,494000,10,2025-09-29,Pack Starter,Gagné,1
+LD-100505,2025-04-06,Salon,Industrie,11-50,DG,Cameroun,Douala,181000,12,2025-05-03,Pack Pro,Contacté,0
+LD-100506,2025-01-28,Emailing,Tech,51-200,Chef de Projet,Cameroun,Yaoundé,153000,6,2025-11-10,Pack Pro,Nouveau,0
+LD-100507,2025-07-19,Salon,Santé,1-10,Autre,Cameroun,Douala,641000,11,2025-12-17,Pack Entreprise,Gagné,1
+LD-100508,2025-03-01,Google Ads,Tech,51-200,Responsable Achats,Cameroun,Douala,368000,7,2025-10-24,Pack Starter,Contacté,0
+LD-100509,2025-01-20,Facebook Ads,Tech,1-10,Manager Opérations,Cameroun,Yaoundé,238000,11,2025-08-29,Pack Starter,RDV pris,1
+LD-100510,2025-03-07,LinkedIn,Retail,11-50,Chef de Projet,Cameroun,Douala,238000,13,2025-07-11,Pack Pro,Contacté,1
+LD-100511,2025-07-28,Facebook Ads,Éducation,1-10,Responsable Achats,Cameroun,Douala,233000,5,2025-10-28,Pack Pro,Contacté,0
+LD-100512,2025-09-17,Facebook Ads,Finance,11-50,Manager Opérations,Cameroun,Douala,222000,6,2025-11-17,Pack Pro,Contacté,1
+LD-100513,2025-01-23,LinkedIn,Finance,51-200,Autre,Cameroun,Yaoundé,119000,6,2025-03-22,Pack Starter,Contacté,0
+LD-100514,2025-10-17,Referral,Éducation,11-50,Chef de Projet,Cameroun,Buea,80000,6,2025-10-24,Pack Starter,Nouveau,0
+LD-100515,2025-08-17,Emailing,Santé,1-10,Autre,Cameroun,Bafoussam,315000,5,2025-09-23,Pack Pro,Nouveau,0
+LD-100516,2025-12-18,Salon,Tech,1-10,Autre,Cameroun,Yaoundé,243000,8,2025-12-30,Pack Pro,Gagné,1
+LD-100517,2025-03-31,Emailing,Éducation,201-500,Responsable Achats,Cameroun,Yaoundé,549000,10,2025-05-16,Pack Pro,Contacté,1
+LD-100518,2025-05-22,Salon,Santé,1-10,Chef de Projet,Cameroun,Yaoundé,403000,10,2025-06-16,Pack Starter,Proposition,1
+LD-100519,2025-12-14,Referral,Tech,51-200,Chef de Projet,Cameroun,Douala,398000,8,2026-01-09,Pack Starter,Gagné,1
+LD-100520,2025-10-25,Facebook Ads,Services,11-50,Chef de Projet,Cameroun,Douala,216000,5,2025-11-24,Pack Entreprise,Gagné,1
+LD-100521,2025-06-25,Referral,Éducation,1-10,Chef de Projet,Cameroun,Yaoundé,328000,8,2025-10-21,Pack Pro,Proposition,1
+LD-100522,2025-07-01,Facebook Ads,Retail,51-200,Chef de Projet,Cameroun,Yaoundé,415000,6,2025-10-12,Pack Starter,Gagné,1
+LD-100523,2025-03-28,Facebook Ads,Finance,11-50,Autre,Cameroun,Douala,479000,12,2025-10-28,Pack Entreprise,Nouveau,0
+LD-100524,2025-10-09,Facebook Ads,Éducation,1-10,Responsable Achats,Cameroun,Garoua,333000,6,2025-12-19,Pack Pro,Nouveau,0
+LD-100525,2025-02-11,Emailing,Industrie,500+,Chef de Projet,Cameroun,Yaoundé,544000,6,2025-05-21,Pack Starter,Gagné,1
+LD-100526,2025-08-05,Salon,Tech,1-10,DRH,Cameroun,Douala,351000,6,2025-12-20,Pack Starter,RDV pris,0
+LD-100527,2025-03-20,Site Web,Finance,11-50,Manager Opérations,Cameroun,Douala,493000,3,2025-07-09,Pack Pro,Gagné,1
+LD-100528,2025-10-19,Site Web,Retail,11-50,Chef de Projet,Cameroun,Douala,262000,7,2025-12-30,Pack Starter,Perdu,0
+LD-100529,2025-12-31,Emailing,Retail,11-50,Chef de Projet,Cameroun,Douala,50000,5,2026-01-05,Pack Pro,RDV pris,1
+LD-100530,2025-12-24,Facebook Ads,Retail,51-200,Manager Opérations,Cameroun,Douala,398000,12,2025-12-26,Pack Pro,Proposition,1
+LD-100531,2025-08-31,Emailing,Tech,1-10,Manager Opérations,Cameroun,Douala,481000,7,2025-12-12,Pack Starter,Proposition,0
+LD-100532,2025-02-01,Emailing,Services,500+,Responsable Achats,Cameroun,Douala,454000,6,2025-02-11,Pack Entreprise,RDV pris,1
+LD-100533,2025-12-27,Emailing,Finance,51-200,DAF,Cameroun,Douala,426000,8,2026-01-09,Pack Starter,Gagné,1
+LD-100534,2025-09-01,Facebook Ads,Éducation,500+,DRH,Cameroun,Yaoundé,287000,5,2025-09-06,Pack Starter,Gagné,1
+LD-100535,2025-12-05,Facebook Ads,Finance,201-500,Autre,Cameroun,Yaoundé,205000,8,2025-12-13,Pack Pro,Contacté,1
+LD-100536,2025-02-08,Site Web,Finance,500+,Responsable Achats,Cameroun,Douala,449000,5,2025-09-01,Pack Pro,Gagné,1
+LD-100537,2025-05-13,Facebook Ads,Retail,51-200,Autre,Cameroun,Douala,427000,6,2025-12-30,Pack Starter,Contacté,1
+LD-100538,2025-04-11,Google Ads,Services,11-50,DRH,Cameroun,Douala,249000,8,2025-08-02,Pack Pro,Contacté,0
+LD-100539,2025-04-29,Google Ads,Santé,11-50,Chef de Projet,Cameroun,Douala,550000,9,2025-05-30,Pack Entreprise,RDV pris,1
+LD-100540,2025-05-19,Facebook Ads,Tech,51-200,Manager Opérations,Cameroun,Douala,191000,3,2025-07-13,Pack Pro,Contacté,0
+LD-100541,2025-04-07,Facebook Ads,Finance,11-50,Chef de Projet,Cameroun,Douala,245000,7,2025-12-15,Pack Pro,RDV pris,0
+LD-100542,2026-01-11,Site Web,Finance,51-200,Chef de Projet,Cameroun,Douala,645000,4,2026-01-13,Pack Starter,Gagné,1
+LD-100543,2025-03-04,Emailing,Services,1-10,Chef de Projet,Cameroun,Buea,506000,7,2025-04-04,Pack Starter,Contacté,0
+LD-100544,2025-04-19,Site Web,Tech,201-500,Autre,Cameroun,Douala,286000,7,2025-07-31,Pack Pro,RDV pris,1
+LD-100545,2025-04-19,Google Ads,Tech,1-10,Manager Opérations,Cameroun,Bafoussam,402000,6,2025-06-29,Pack Starter,Contacté,0
+LD-100546,2025-08-23,Google Ads,Tech,500+,DG,Cameroun,Douala,378000,6,2025-09-17,Pack Pro,Gagné,1
+LD-100547,2025-03-28,Google Ads,Retail,1-10,DRH,Cameroun,Douala,50000,2,2025-11-30,Pack Starter,RDV pris,1
+LD-100548,2025-08-28,Google Ads,Santé,1-10,Chef de Projet,Cameroun,Buea,187000,6,2025-11-21,Pack Starter,Gagné,1
+LD-100549,2025-12-27,Facebook Ads,Finance,201-500,Manager Opérations,Cameroun,Douala,341000,8,2025-12-30,Pack Starter,Proposition,1
+LD-100550,2025-02-17,Salon,Industrie,201-500,Manager Opérations,Cameroun,Yaoundé,286000,15,2025-09-20,Pack Starter,Gagné,1
+LD-100551,2025-10-20,Site Web,Industrie,51-200,Manager Opérations,Cameroun,Kribi,394000,10,2025-11-24,Pack Starter,Proposition,1
+LD-100552,2025-12-07,LinkedIn,Retail,500+,Responsable Achats,Cameroun,Yaoundé,553000,10,2025-12-09,Pack Pro,RDV pris,1
+LD-100553,2025-06-01,Google Ads,Finance,1-10,Chef de Projet,Cameroun,Douala,292000,4,2025-09-11,Pack Pro,Contacté,0
+LD-100554,2025-10-20,Google Ads,Services,201-500,Chef de Projet,Cameroun,Douala,160000,7,2025-11-04,Pack Starter,Proposition,1
+LD-100555,2025-03-07,Facebook Ads,Santé,11-50,Chef de Projet,Cameroun,Douala,408000,7,2025-05-22,Pack Starter,Perdu,0
+LD-100556,2025-08-05,Google Ads,Finance,11-50,Chef de Projet,Cameroun,Douala,291000,4,2025-12-25,Pack Pro,Perdu,0
+LD-100557,2026-01-12,LinkedIn,Tech,11-50,Autre,Cameroun,Douala,322000,6,2026-01-13,Pack Starter,RDV pris,1
+LD-100558,2025-02-01,Google Ads,Industrie,1-10,Manager Opérations,Cameroun,Garoua,297000,2,2025-03-19,Pack Pro,Proposition,0
+LD-100559,2025-07-10,LinkedIn,Services,11-50,Autre,Cameroun,Yaoundé,754000,10,2025-12-17,Pack Pro,Contacté,1
+LD-100560,2025-10-10,Emailing,Retail,51-200,DAF,Cameroun,Douala,50000,4,2025-12-04,Pack Pro,Gagné,1
+LD-100561,2025-05-12,Google Ads,Tech,1-10,Chef de Projet,Cameroun,Douala,280000,7,2025-12-14,Pack Entreprise,Perdu,0
+LD-100562,2025-07-04,Facebook Ads,Retail,500+,Chef de Projet,Cameroun,Yaoundé,349000,5,2025-11-25,Pack Pro,Nouveau,0
+LD-100563,2026-01-03,Facebook Ads,Santé,11-50,Manager Opérations,Cameroun,Garoua,209000,4,2026-01-06,Pack Entreprise,Contacté,1
+LD-100564,2025-04-12,Facebook Ads,Éducation,1-10,DRH,Cameroun,Douala,512000,6,2025-09-07,Pack Entreprise,Contacté,0
+LD-100565,2025-08-20,LinkedIn,Industrie,51-200,Manager Opérations,Cameroun,Douala,496000,7,2025-11-06,Pack Starter,Gagné,1
+LD-100566,2025-05-04,Salon,Santé,1-10,Responsable Achats,Cameroun,Bafoussam,341000,5,2025-11-03,Pack Starter,Contacté,0
+LD-100567,2025-02-21,Emailing,Industrie,1-10,Autre,Cameroun,Garoua,301000,6,2025-05-13,Pack Starter,Gagné,1
+LD-100568,2025-06-05,Referral,Retail,51-200,Responsable Achats,Cameroun,Garoua,330000,7,2025-08-18,Pack Starter,RDV pris,1
+LD-100569,2025-05-14,Google Ads,Retail,1-10,DAF,Cameroun,Douala,331000,6,2025-07-12,Pack Pro,Nouveau,0
+LD-100570,2025-10-13,Facebook Ads,Santé,1-10,Manager Opérations,Cameroun,Douala,336000,5,2025-11-09,Pack Starter,Contacté,0
+LD-100571,2025-10-19,Google Ads,Tech,51-200,Responsable Achats,Cameroun,Douala,316000,7,2025-11-02,Pack Starter,Proposition,1
+LD-100572,2025-08-15,Google Ads,Industrie,1-10,DG,Cameroun,Douala,395000,7,2025-08-20,Pack Starter,Contacté,0
+LD-100573,2025-03-09,Emailing,Retail,201-500,Manager Opérations,Cameroun,Garoua,486000,7,2025-12-26,Pack Pro,Contacté,1
+LD-100574,2025-07-07,LinkedIn,Éducation,51-200,Manager Opérations,Cameroun,Douala,129000,13,2025-07-21,Pack Pro,Gagné,1
+LD-100575,2025-09-09,Google Ads,Finance,1-10,DAF,Cameroun,Yaoundé,161000,4,2025-12-30,Pack Entreprise,Perdu,0
+LD-100576,2025-04-05,Google Ads,Finance,11-50,Manager Opérations,Cameroun,Garoua,50000,7,2025-04-05,Pack Starter,RDV pris,0
+LD-100577,2025-03-09,Facebook Ads,Santé,1-10,Manager Opérations,Cameroun,Kribi,506000,8,2025-11-05,Pack Starter,Nouveau,0
+LD-100578,2025-02-19,Site Web,Services,51-200,Chef de Projet,Cameroun,Yaoundé,395000,9,2025-06-07,Pack Entreprise,Nouveau,0
+LD-100579,2025-09-27,Facebook Ads,Tech,1-10,Responsable Achats,Cameroun,Buea,441000,9,2025-11-22,Pack Pro,Gagné,1
+LD-100580,2025-04-30,Facebook Ads,Retail,500+,DRH,Cameroun,Douala,93000,5,2025-07-12,Pack Pro,Proposition,0
+LD-100581,2025-06-13,Facebook Ads,Santé,1-10,Autre,Cameroun,Douala,671000,3,2025-09-26,Pack Pro,Proposition,0
+LD-100582,2025-08-03,Salon,Finance,51-200,Manager Opérations,Cameroun,Douala,240000,8,2025-10-16,Pack Starter,Proposition,1
+LD-100583,2025-08-22,LinkedIn,Éducation,1-10,DG,Cameroun,Kribi,380000,10,2025-11-06,Pack Entreprise,Gagné,1
+LD-100584,2025-12-03,Referral,Santé,1-10,Autre,Cameroun,Garoua,504000,10,2025-12-19,Pack Pro,Contacté,0
+LD-100585,2025-10-05,Google Ads,Industrie,11-50,DRH,Cameroun,Douala,172000,7,2025-11-28,Pack Pro,Gagné,1
+LD-100586,2025-06-27,Facebook Ads,Industrie,11-50,Chef de Projet,Cameroun,Douala,252000,12,2025-12-09,Pack Pro,Gagné,1
+LD-100587,2025-02-25,Emailing,Tech,500+,Chef de Projet,Cameroun,Douala,382000,8,2025-07-15,Pack Starter,Contacté,1
+LD-100588,2025-03-04,Facebook Ads,Finance,1-10,Autre,Cameroun,Douala,864000,6,2025-06-26,Pack Starter,RDV pris,0
+LD-100589,2025-11-06,Facebook Ads,Industrie,1-10,Autre,Cameroun,Bafoussam,404000,6,2025-11-15,Pack Pro,Gagné,1
+LD-100590,2025-05-11,LinkedIn,Industrie,11-50,DRH,Cameroun,Douala,639000,6,2025-08-08,Pack Pro,Gagné,1
+LD-100591,2025-12-14,Facebook Ads,Services,11-50,Chef de Projet,Cameroun,Yaoundé,567000,8,2025-12-17,Pack Starter,Contacté,0
+LD-100592,2025-05-13,Facebook Ads,Tech,201-500,Responsable Achats,Cameroun,Yaoundé,416000,4,2025-06-26,Pack Starter,Proposition,0
+LD-100593,2025-09-11,Salon,Tech,201-500,Chef de Projet,Cameroun,Douala,172000,7,2026-01-08,Pack Entreprise,Contacté,1
+LD-100594,2025-08-03,LinkedIn,Retail,201-500,Manager Opérations,Cameroun,Douala,541000,2,2025-08-17,Pack Starter,RDV pris,0
+LD-100595,2025-04-27,Google Ads,Industrie,1-10,DG,Cameroun,Kribi,80000,10,2025-08-31,Pack Starter,RDV pris,0
+LD-100596,2025-08-12,Google Ads,Retail,11-50,DG,Cameroun,Yaoundé,638000,8,2025-12-19,Pack Pro,Contacté,1
+LD-100597,2025-03-26,Salon,Services,51-200,DG,Cameroun,Douala,386000,8,2025-12-31,Pack Pro,Gagné,1
+LD-100598,2025-07-03,Facebook Ads,Finance,11-50,DAF,Cameroun,Douala,50000,4,2025-07-31,Pack Pro,Perdu,0
+LD-100599,2025-01-15,Facebook Ads,Santé,51-200,DRH,Cameroun,Garoua,289000,5,2025-03-15,Pack Entreprise,Perdu,0
